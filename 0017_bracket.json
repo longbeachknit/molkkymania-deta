@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:16:30.667Z",
+  "updatedAt": "2026-11-29T04:18:50.441Z",
   "eventCode": "0017",
   "rounds": [
     {
@@ -695,47 +695,76 @@
         {
           "team1": "SQUARE WHITE",
           "team2": "ロケット",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "PRIDE GARLIC 受注アミーゴ",
           "team2": "SQUARE BLACK",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "モルゴ13",
           "team2": "わっかりました",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "モルログ",
           "team2": "モルックの東郷〜僕たちは有事の前に動く〜",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ササモルB",
           "team2": "はたちゃん",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "五投建設Ace",
           "team2": "マイゾックス03",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "モルックス4",
           "team2": "MARU A",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "人狼会",
+          "team2": "鳥せい本店_欠勤族",
+          "win1": false,
+          "win2": true
+        }
+      ]
+    },
+    {
+      "name": "5回戦",
+      "matches": [
+        {
+          "team1": "",
+          "team2": "SQUARE BLACK",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "わっかりました",
+          "team2": "モルログ",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "ササモルB",
+          "team2": "五投建設Ace",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "モルックス4",
           "team2": "鳥せい本店_欠勤族",
           "win1": false,
           "win2": false
