@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:42:57.518Z",
+  "updatedAt": "2026-11-29T02:20:25.825Z",
   "eventCode": "0017",
   "rounds": [
     {
@@ -397,73 +397,73 @@
         {
           "team1": "SQUARE WHITE",
           "team2": "川尻組パール",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "KWN②",
           "team2": "マイゾックス4",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "投げてCHODAI",
           "team2": "MöRock",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ロケット",
           "team2": "S&B 制御",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "Oneteam.源",
           "team2": "PRIDE GARLIC 受注アミーゴ",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "KWN①",
           "team2": "PRIDE GARLIC なんとかなる",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "SQUARE BLACK",
           "team2": "ネスレモルック倶楽部 チョコ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "第一ツナサラダ丸",
           "team2": "モルクラックス",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "NTT-AT アイピーエス 大阪支店A",
           "team2": "第二ツナサラダ丸",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "モルゴ13",
           "team2": "スピアーズ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "なんでもん",
           "team2": "Stella⭐︎",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "わっかりました",
           "team2": "チームパインアメ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -475,20 +475,20 @@
         {
           "team1": "卒煙倶楽部",
           "team2": "ぷいぷいモルッカーズ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "MARU B",
           "team2": "毎日が地獄です",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "SniperWoods",
           "team2": "モルックの東郷〜僕たちは有事の前に動く〜",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "Oneteam.東",
@@ -499,90 +499,191 @@
         {
           "team1": "ササモルB",
           "team2": "NA・SU・YA Mölkky",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "はたちゃん",
           "team2": "RARE PARTS",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "五投建設Joker",
           "team2": "ハイストーン",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "モルックヨーグル",
           "team2": "五投建設Ace",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "梅田紳士倶楽部",
           "team2": "PRIDE GARLIC りょうくんとおじおじ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "サカモトズ",
           "team2": "木の棒が投げたいヤマトさん",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "マイゾックス03",
           "team2": "スピアーズ2",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "HIGUZUMI feat. K",
           "team2": "PRIDE GARLIC 角田組",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "川尻組ダイヤモンド",
           "team2": "モルックス4",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "HCBT1",
           "team2": "ポポポポ〜ン",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ダイワ精密",
           "team2": "MARU A",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "HIRAKATA DETECTIVES",
           "team2": "運と技【遊】",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "人狼会",
           "team2": "最高フォー⭐︎",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "鳥せい本店_欠勤族",
           "team2": "ササモルA",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "マイゾックス01",
           "team2": "コーク生野 B",
+          "win1": true,
+          "win2": false
+        }
+      ]
+    },
+    {
+      "name": "3回戦",
+      "matches": [
+        {
+          "team1": "SQUARE WHITE",
+          "team2": "KWN②",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "投げてCHODAI",
+          "team2": "ロケット",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "PRIDE GARLIC 受注アミーゴ",
+          "team2": "PRIDE GARLIC なんとかなる",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "SQUARE BLACK",
+          "team2": "第一ツナサラダ丸",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "NTT-AT アイピーエス 大阪支店A",
+          "team2": "モルゴ13",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "Stella⭐︎",
+          "team2": "わっかりました",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "",
+          "team2": "卒煙倶楽部",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "MARU B",
+          "team2": "モルックの東郷〜僕たちは有事の前に動く〜",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "",
+          "team2": "ササモルB",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "はたちゃん",
+          "team2": "ハイストーン",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "五投建設Ace",
+          "team2": "梅田紳士倶楽部",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "サカモトズ",
+          "team2": "マイゾックス03",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "PRIDE GARLIC 角田組",
+          "team2": "モルックス4",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "HCBT1",
+          "team2": "MARU A",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "運と技【遊】",
+          "team2": "人狼会",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "鳥せい本店_欠勤族",
+          "team2": "マイゾックス01",
           "win1": false,
           "win2": false
         }
