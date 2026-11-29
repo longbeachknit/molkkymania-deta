@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:34:41.988Z",
+  "updatedAt": "2026-11-29T01:42:57.518Z",
   "eventCode": "0017",
   "rounds": [
     {
@@ -92,7 +92,7 @@
         {
           "team1": "第一ツナサラダ丸",
           "team2": "Neovetsモルック部",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -381,7 +381,7 @@
           "team1": "KWN③",
           "team2": "マイゾックス01",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "コーク生野 B",
@@ -437,7 +437,7 @@
           "win2": false
         },
         {
-          "team1": "",
+          "team1": "第一ツナサラダ丸",
           "team2": "モルクラックス",
           "win1": false,
           "win2": false
@@ -581,7 +581,7 @@
           "win2": false
         },
         {
-          "team1": "",
+          "team1": "マイゾックス01",
           "team2": "コーク生野 B",
           "win1": false,
           "win2": false
