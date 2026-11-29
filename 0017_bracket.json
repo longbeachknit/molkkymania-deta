@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:18:50.090Z",
+  "updatedAt": "2026-11-29T01:34:41.988Z",
   "eventCode": "0017",
   "rounds": [
     {
@@ -38,7 +38,7 @@
         {
           "team1": "MöRock",
           "team2": "コーク生野 A",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -62,7 +62,7 @@
         {
           "team1": "PRIDE GARLIC 受注アミーゴ",
           "team2": "東郷製作所〜プイプイモルキー設計部隊〜",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -110,7 +110,7 @@
         {
           "team1": "第二ツナサラダ丸",
           "team2": "S&B 計測",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -165,7 +165,7 @@
           "team1": "tendon Red",
           "team2": "卒煙倶楽部",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "ぷいぷいモルッカーズ",
@@ -188,7 +188,7 @@
         {
           "team1": "SniperWoods",
           "team2": "アフロ田中",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -206,7 +206,7 @@
         {
           "team1": "モルバズ“鳥せい本店”",
           "team2": "MARU C",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -231,12 +231,12 @@
           "team1": "NTT-AT アイピーエス 大阪支店B",
           "team2": "RARE PARTS",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "五投建設Joker",
           "team2": "東郷製作所〜ドラムとモルック〜",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -254,7 +254,7 @@
         {
           "team1": "五投建設Ace",
           "team2": "マイゾックス2",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -284,7 +284,7 @@
         {
           "team1": "マイゾックス03",
           "team2": "メイムース",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -332,7 +332,7 @@
         {
           "team1": "ダイワ精密",
           "team2": "Urad",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -356,7 +356,7 @@
         {
           "team1": "人狼会",
           "team2": "tendon Blue",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -408,7 +408,7 @@
         },
         {
           "team1": "投げてCHODAI",
-          "team2": "",
+          "team2": "MöRock",
           "win1": false,
           "win2": false
         },
@@ -420,7 +420,7 @@
         },
         {
           "team1": "Oneteam.源",
-          "team2": "",
+          "team2": "PRIDE GARLIC 受注アミーゴ",
           "win1": false,
           "win2": false
         },
@@ -444,7 +444,7 @@
         },
         {
           "team1": "NTT-AT アイピーエス 大阪支店A",
-          "team2": "",
+          "team2": "第二ツナサラダ丸",
           "win1": false,
           "win2": false
         },
@@ -473,7 +473,7 @@
           "win2": false
         },
         {
-          "team1": "",
+          "team1": "卒煙倶楽部",
           "team2": "ぷいぷいモルッカーズ",
           "win1": false,
           "win2": false
@@ -485,14 +485,14 @@
           "win2": false
         },
         {
-          "team1": "",
+          "team1": "SniperWoods",
           "team2": "モルックの東郷〜僕たちは有事の前に動く〜",
           "win1": false,
           "win2": false
         },
         {
           "team1": "Oneteam.東",
-          "team2": "",
+          "team2": "モルバズ“鳥せい本店”",
           "win1": false,
           "win2": false
         },
@@ -504,19 +504,19 @@
         },
         {
           "team1": "はたちゃん",
-          "team2": "",
+          "team2": "RARE PARTS",
           "win1": false,
           "win2": false
         },
         {
-          "team1": "",
+          "team1": "五投建設Joker",
           "team2": "ハイストーン",
           "win1": false,
           "win2": false
         },
         {
           "team1": "モルックヨーグル",
-          "team2": "",
+          "team2": "五投建設Ace",
           "win1": false,
           "win2": false
         },
@@ -533,7 +533,7 @@
           "win2": false
         },
         {
-          "team1": "",
+          "team1": "マイゾックス03",
           "team2": "スピアーズ2",
           "win1": false,
           "win2": false
@@ -557,7 +557,7 @@
           "win2": false
         },
         {
-          "team1": "",
+          "team1": "ダイワ精密",
           "team2": "MARU A",
           "win1": false,
           "win2": false
@@ -569,7 +569,7 @@
           "win2": false
         },
         {
-          "team1": "",
+          "team1": "人狼会",
           "team2": "最高フォー⭐︎",
           "win1": false,
           "win2": false
