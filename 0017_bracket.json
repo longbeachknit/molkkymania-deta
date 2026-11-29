@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T04:22:33.349Z",
+  "updatedAt": "2026-11-29T01:03:21.725Z",
   "eventCode": "0017",
   "rounds": [
     {
@@ -300,10 +300,10 @@
           "win2": false
         },
         {
-          "team1": "きらきらきらら",
+          "team1": "",
           "team2": "PRIDE GARLIC 角田組",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "川尻組ダイヤモンド",
@@ -540,7 +540,7 @@
         },
         {
           "team1": "HIGUZUMI feat. K",
-          "team2": "",
+          "team2": "PRIDE GARLIC 角田組",
           "win1": false,
           "win2": false
         },
