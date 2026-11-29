@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:20:40.817Z",
+  "updatedAt": "2026-11-29T05:03:54.976Z",
   "eventCode": "0017",
   "rounds": [
     {
@@ -749,22 +749,39 @@
           "team1": "",
           "team2": "SQUARE BLACK",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "わっかりました",
           "team2": "モルログ",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "ササモルB",
           "team2": "五投建設Ace",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "モルックス4",
+          "team2": "鳥せい本店_欠勤族",
+          "win1": false,
+          "win2": true
+        }
+      ]
+    },
+    {
+      "name": "準決勝",
+      "matches": [
+        {
+          "team1": "SQUARE BLACK",
+          "team2": "モルログ",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "五投建設Ace",
           "team2": "鳥せい本店_欠勤族",
           "win1": false,
           "win2": false
