@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:20:25.825Z",
+  "updatedAt": "2026-11-29T02:27:59.398Z",
   "eventCode": "0017",
   "rounds": [
     {
@@ -469,7 +469,7 @@
         {
           "team1": "モルログ",
           "team2": "ホクビモルック部",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -493,7 +493,7 @@
         {
           "team1": "Oneteam.東",
           "team2": "モルバズ“鳥せい本店”",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
@@ -628,7 +628,7 @@
           "win2": false
         },
         {
-          "team1": "",
+          "team1": "モルログ",
           "team2": "卒煙倶楽部",
           "win1": false,
           "win2": false
@@ -640,7 +640,7 @@
           "win2": false
         },
         {
-          "team1": "",
+          "team1": "Oneteam.東",
           "team2": "ササモルB",
           "win1": false,
           "win2": false
