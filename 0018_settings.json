@@ -255,8 +255,579 @@
       "tourneyCode": "05"
     }
   ],
-  "teams": [],
-  "teamsUpdatedAt": "",
+  "teams": [
+    {
+      "id": "001",
+      "name": "GRATEFUL T.Y.Y.Y",
+      "members": "enc1:idTmj9Hsxcv8idDrX5CwsNW9lovCyo/XwQGA/smP192Qorkc2pDSifH6jfuNjdHh"
+    },
+    {
+      "id": "002",
+      "name": "MASA1.M.C③",
+      "members": "enc1:itj+jf3AyvjviOb/X5GVn9WFqIj94IL0ygGN2NyNzPiTtITUiZY="
+    },
+    {
+      "id": "003",
+      "name": "第5世代",
+      "members": "enc1:i9/Uj9HsxePYi8HNX5Crt9emhYXv+Y7SygGM1eeB49eQib3VlpI="
+    },
+    {
+      "id": "004",
+      "name": "浦安鉄筋兄弟",
+      "members": "enc1:iN/jguz3yvjgiv3rX5O1vNethojuyY7P08Tr5w=="
+    },
+    {
+      "id": "005",
+      "name": "ブラッキーズYO",
+      "members": "enc1:i9/Yguz3yMzLiMTkX5CdvdaMkYjR34/Rww=="
+    },
+    {
+      "id": "006",
+      "name": "MASA1.M.C②",
+      "members": "enc1:iOP7jvXayO7siNPDleOqHtSNqInV+YLRwsTv5Q=="
+    },
+    {
+      "id": "007",
+      "name": "青春学園",
+      "members": "enc1:idTmjtrIyPrlidD/X5OTltiCgovq2o/R1wGL6NOK9fyWrIvTs7GO7f+M1O0BjtjNjuDDk7C92L2p"
+    },
+    {
+      "id": "008",
+      "name": "OTZ",
+      "members": "enc1:iNnnjt/3yNLeiM3elem6HtWDhIjd1IzA5cnR9g=="
+    },
+    {
+      "id": "009",
+      "name": "TEAM AKD",
+      "members": "enc1:iN/jjfboytf9QY3J45att9aunYvz90eM3LOP/d2NzfaTrIc="
+    },
+    {
+      "id": "010",
+      "name": "miss",
+      "members": "enc1:iMHIj9f2ydDpiNH4X5Cmr9W9vYrQ+I77xw=="
+    },
+    {
+      "id": "011",
+      "name": "トラストビジョンAA",
+      "members": "enc1:iNHgg/zdyP36idP4X5CiltWFqITv40eOzrCB8+iM0NFZy5C117TIisjB"
+    },
+    {
+      "id": "012",
+      "name": "かず＆なお",
+      "members": "enc1:i8zCjvn1ydPKQY7fypCrt9WXvYrY/ozV9w=="
+    },
+    {
+      "id": "013",
+      "name": "ま組のひと",
+      "members": "enc1:hPrbg9vOyN/0iODvltGKHtSPpYX4yI3aycnQ6UGMw+6coLnVvb6J1vNHg8majebOj9nV"
+    },
+    {
+      "id": "014",
+      "name": "レソト王国反乱軍",
+      "members": "enc1:ivbRjtrIyPrlhdXpX5OOnNmos4jQ+w=="
+    },
+    {
+      "id": "015",
+      "name": "SAKURAN333ロウリュ",
+      "members": "enc1:i97Mj9HsyMzzi+jBlti9HtW0sIX4yI7Rzsvg+UGNzPmQn5PWtIeIy8Y="
+    },
+    {
+      "id": "016",
+      "name": "テツ不自由",
+      "members": "enc1:hfjIj9HsxPPtiM3eX5K5gtSKmI7uyojq3c7q7Q=="
+    },
+    {
+      "id": "017",
+      "name": "ゴジンズ",
+      "members": "enc1:hPL+jffRy/LLidDrX5OzpdW2n4jLxg=="
+    },
+    {
+      "id": "018",
+      "name": "大爆発（ダイナマイト）",
+      "members": "enc1:heDpjuXmxdvLQY3M3pOwo9adu4Tv+A=="
+    },
+    {
+      "id": "019",
+      "name": "B.M.apx",
+      "members": "enc1:iMvLjtjPy+P6idDrX5O1rdm1u4rK/I7kwQGO0cyA99uQnbTVoos="
+    },
+    {
+      "id": "020",
+      "name": "猛Look",
+      "members": "enc1:hO7Mg/zdy93AiOzxX5KIrNemhYjzwY/Q8gGPzPOO4MOWr73Ts76O7sY="
+    },
+    {
+      "id": "021",
+      "name": "それいけ！タッピーズ",
+      "members": "enc1:iN/jjfXuy/3PhdvAX5yGq9abvojf9oPX5A=="
+    },
+    {
+      "id": "022",
+      "name": "ロンディーズ",
+      "members": "enc1:i/LSjtvHyOfbiNXRX529j9WivYvk/4330w=="
+    },
+    {
+      "id": "023",
+      "name": "一本道",
+      "members": "enc1:iOXMg/zdy8fsivztX5C9u9emhYnQ5oPX7Q=="
+    },
+    {
+      "id": "024",
+      "name": "国士無双 十三面待ち",
+      "members": "enc1:hOfYjffRytf9iM3eX5K5gtSKmIjo3Y/S5g=="
+    },
+    {
+      "id": "025",
+      "name": "65BRG",
+      "members": "enc1:iN/jjfXuyOnMQYD8x5Oxmtarj4jTyUeN5JOO9cGO69actrYc2oDJiuPTjOKZjdPa"
+    },
+    {
+      "id": "026",
+      "name": "LUNA LUNE",
+      "members": "enc1:iMHlgurtyMzOi8HNX5CdvdWFqIvu2UeDyZqO9PyNzPOQkJQ="
+    },
+    {
+      "id": "027",
+      "name": "SAKURAN333 マヨネーズ",
+      "members": "enc1:iP3gjP/JxdrdhcrhX5GVn9W0sIv34oz/zg=="
+    },
+    {
+      "id": "028",
+      "name": "児島湖Doughnuts Hole",
+      "members": "enc1:iN3NjffVyMzOQYzQ1JOsh9ihm0GG6/qN/baO9eU="
+    },
+    {
+      "id": "029",
+      "name": "アルペジオ",
+      "members": "enc1:iN/jjdXdyPTEiMTkX5CdvdaMkYnQwo/R9Q=="
+    },
+    {
+      "id": "030",
+      "name": "日限山と俺らとモルックと①",
+      "members": "enc1:hNT+j9Hsxcv8idPaX5CdvdavvIjW1Izd4AGB4dmP6NuRlbLWmow="
+    },
+    {
+      "id": "031",
+      "name": "こあらくらぶ チームＡ",
+      "members": "enc1:i9fpjdvNytbni/DAX5Cfm9mkpo7u54jq4M7p1kGMxPyTnJLUj4aLw8s="
+    },
+    {
+      "id": "032",
+      "name": "L-THINKS",
+      "members": "enc1:idTeguz3y/3PidD/X5GVuNW8qoTNw47P0wGM1P2B49ect44="
+    },
+    {
+      "id": "033",
+      "name": "コッペパン",
+      "members": "enc1:iOrBg9DzyMzOiPv4X5Con9iJv4vCyoP/zAGN7MCBz/mQv77Vjq0="
+    },
+    {
+      "id": "034",
+      "name": "おかぴ",
+      "members": "enc1:iN3NjP/JxePYi+vrX5CiuNWFqIj6/4/Q8g=="
+    },
+    {
+      "id": "035",
+      "name": "chee!",
+      "members": "enc1:i/LljffVy/DrivbWX52Gvdian4TsxI7P08Tx1EGPzPaTnYbVlp+E9tE="
+    },
+    {
+      "id": "036",
+      "name": "びわこDoughnuts Hole",
+      "members": "enc1:isryjePBydfjQY7R7ZOlitijgEGJ8MOPwaaA5vGK9PY="
+    },
+    {
+      "id": "037",
+      "name": "湘南カヴェリ",
+      "members": "enc1:iMvLjsrjys3MidLXX5ylhtaunYjuyY7P08Tr5w=="
+    },
+    {
+      "id": "038",
+      "name": "高弾道推奨委員会",
+      "members": "enc1:idfBjfboydPoitf6X5OwjNmngovCxY7F5g=="
+    },
+    {
+      "id": "039",
+      "name": "増野良雄",
+      "members": "enc1:iOL7jtjPyNLeidH0X5KGi9W0sIv34I/S5g=="
+    },
+    {
+      "id": "040",
+      "name": "かず家",
+      "members": "enc1:i83aj9HsysfNit30X5yqvNOysIvy/YL268r3y0GAyfidupbVt7xBhs/Ejti3jdXaRZHD+siBhtuv64rQ8w=="
+    },
+    {
+      "id": "041",
+      "name": "今日は俺の誕生日",
+      "members": "enc1:iMvLjdXdy+rJidDrX5Owo9avi4Xmw47P0w=="
+    },
+    {
+      "id": "042",
+      "name": "日限山と俺らとモルックと②",
+      "members": "enc1:i9fNg9XDyNLeiM3eX5yGqtabvoj56I7P0wGN0N6M1emcrKbUi6o="
+    },
+    {
+      "id": "043",
+      "name": "SHIP B",
+      "members": "enc1:idfmjP/JxMrBiM3elem6HtWAlIXJ543p2cnT6EGM0NSTk5bXoryL+fs="
+    },
+    {
+      "id": "044",
+      "name": "トラストビジョンKK",
+      "members": "enc1:iM71js/Qytf9QYzE/JCehNe6iEGH+8+O97KPxumP7N5Zy6+O1IXVhu3Ojtyl"
+    },
+    {
+      "id": "045",
+      "name": "QED",
+      "members": "enc1:i9fpjsXPysHThM/YX5GXptW9uIr73I70w8jV2Q=="
+    },
+    {
+      "id": "046",
+      "name": "こあらくらぶ チームＢ",
+      "members": "enc1:idbpj9TkyvzZiOT3leybHtmPvoX4yI7F2svA0EGNyeOWrbfWrp2J1+yMwvs="
+    },
+    {
+      "id": "047",
+      "name": "Yötora-bell",
+      "members": "enc1:iN/Sgv3byN/OQY3M+Jyumtmkvovn/A=="
+    },
+    {
+      "id": "048",
+      "name": "ブルートップ",
+      "members": "enc1:hNnYg83yxOn9iM3fX5Owg9WDhIT06Y/T+Q=="
+    },
+    {
+      "id": "049",
+      "name": "SHIP A",
+      "members": "enc1:iuHljuPQyOPui//jX5CCiNWFqIrz847P08Tr5w=="
+    },
+    {
+      "id": "050",
+      "name": "​ゆーーだい頼み",
+      "members": "enc1:iN/jjfXuy9ziiNbjX5GVuNWLhoT06I7P3gGB6M2B49eQuKHXl6U="
+    },
+    {
+      "id": "051",
+      "name": "POLPOL.NOMAD",
+      "members": "enc1:heT7jfboyPTEiPnKX5Cfk9avpIjq5Y7I0sTr50GP6OiSuYLVubKJ1dY="
+    },
+    {
+      "id": "052",
+      "name": "青熊",
+      "members": "enc1:hNLng/zdxPHUiPnlX5OFmNa7vojC8Q=="
+    },
+    {
+      "id": "053",
+      "name": "チーム三陽B",
+      "members": "enc1:iN/jjtrIy+rJQY/Ex5yqvNiAgYnW50eC0rSN2NyP/+CQmoM="
+    },
+    {
+      "id": "054",
+      "name": "TT",
+      "members": "enc1:iND7g9j5ydfjiNTSX5CdvdasoorQ0A=="
+    },
+    {
+      "id": "055",
+      "name": "ゲノム団",
+      "members": "enc1:hevrjtrIyP36iM3eX526ltW8qovw5o/T+QGM0/iP6N+QsZ/Uib4="
+    },
+    {
+      "id": "056",
+      "name": "チーム三陽C",
+      "members": "enc1:iMHljP/Jy/TDit7mX5Cjrd+ar4jLxkeOy5WN3vCO0eOQiZg="
+    },
+    {
+      "id": "057",
+      "name": "Vモル",
+      "members": "enc1:iN7djffVyMzDhPDJX5GRuNilkYnV9I7Rzg=="
+    },
+    {
+      "id": "058",
+      "name": "ihana",
+      "members": "enc1:hcj+jP/Jyt3chO74ltClHtiVp4r73ILywcrB0w=="
+    },
+    {
+      "id": "059",
+      "name": "リキッドモダニティーズ",
+      "members": "enc1:iN7dhMPoxOn9iNXRX52iuNWuhYjh847F9sjMw0GB0cyQqojVoYeJ1vM="
+    },
+    {
+      "id": "060",
+      "name": "OOH",
+      "members": "enc1:idL8guz3y/HTiPr9X5GWuNaumYvq4o/S5g=="
+    },
+    {
+      "id": "061",
+      "name": "Coventry",
+      "members": "enc1:iMvLjtjPyvnJiMz8X5CggtavhIv2747SygGNx8ONzPiSiKLUirU="
+    },
+    {
+      "id": "062",
+      "name": "PHÖENIXXX A.T",
+      "members": "enc1:i9Ddjf3JyMzDQY3J45att9aunYvk/4748A=="
+    },
+    {
+      "id": "063",
+      "name": "CLÁSSICO",
+      "members": "enc1:i9Hog9vOyvnyQYza+pysptW3vIjW30eOy4yB7uOM9dY="
+    },
+    {
+      "id": "064",
+      "name": "SISU_Y.E",
+      "members": "enc1:i/LSjdvBxePYidP4X5OxmtSKvojrxo3DwA=="
+    },
+    {
+      "id": "065",
+      "name": "Valo Molkky",
+      "members": "enc1:hNLmg/zdy/DlidDrX5CDnNW0sIjW1ILw/QGB8sWM2t2Sk7zWq4+J1M9HjdqDgPjkjNnjWcmKutWh3YjY/4ztsg=="
+    },
+    {
+      "id": "066",
+      "name": "Extroverts",
+      "members": "enc1:iMvLjtjPxPLVidPOX5CJldWTr4Xnxo7SygGA2OeO4MOQq57XjLs="
+    },
+    {
+      "id": "067",
+      "name": "NEXT GENERATION",
+      "members": "enc1:idfBjfboy/HdhOngX5CSpdiBtYrAyI7X3A=="
+    },
+    {
+      "id": "068",
+      "name": "闇の炎に抱かれて消えろ！",
+      "members": "enc1:iN/jgv3byNjvidPOX52IjdaMkYT16o/S8g=="
+    },
+    {
+      "id": "069",
+      "name": "眞田美洲高校 木棋部",
+      "members": "enc1:iN3Nguz3yvrqit3/X5CxrdWDvojq743b7gGO9t6O4MOctrbVlpI="
+    },
+    {
+      "id": "070",
+      "name": "FULLMETAL関東支部",
+      "members": "enc1:hOjijdXdyPnBQYzE/JyqvNWTr4jb64/RwwGM0cCP6eKQqJ7Zq4g="
+    },
+    {
+      "id": "071",
+      "name": "Team Kiitos",
+      "members": "enc1:iND7g9j5yO3siMTXX5Cfm9SKvonR/YPX5MTJ/A=="
+    },
+    {
+      "id": "072",
+      "name": "らくらくモルック",
+      "members": "enc1:iODng+3Ky/DMheboX5Ccg9aumYvuwY7SygGN9MeNzuaRkKPWmoxBic/FjeW2"
+    },
+    {
+      "id": "073",
+      "name": "HRD なげなん",
+      "members": "enc1:iMHlg/zdysrOi9zDX5KGi9W0sIXk3YPX7QGM1syPytedpJ3Uib4="
+    },
+    {
+      "id": "074",
+      "name": "Team aridas",
+      "members": "enc1:iNjxjvv0ysP1iM3fX5yqvNavpIr20o778cjF+UGM6NuQo63Ts4eO7sSI6sYBjNT9gePXnY6n14y7QYvUxo7InI7o2IDOyA=="
+    },
+    {
+      "id": "075",
+      "name": "sfida",
+      "members": "enc1:iOL7jPDNydLTQY/V75GXp9afk4jSykeO9LqOxMQ="
+    },
+    {
+      "id": "076",
+      "name": "Cobra Fangs",
+      "members": "enc1:i/ncjfboxcTwi8XVX5CIl9avpIjf9o/S8gGNzceO4MOTtb7Wq5o="
+    },
+    {
+      "id": "077",
+      "name": "柳川クリエイト",
+      "members": "enc1:iN3UjtvjxdT0QYza3ZOxnteNoYj/0g=="
+    },
+    {
+      "id": "078",
+      "name": "みゆみ",
+      "members": "enc1:i9fNg9XDyMb2isD2X52cuNWBg4r73YzV9wGA/smM9PqTsZjWr5A="
+    },
+    {
+      "id": "079",
+      "name": "もるまにあ",
+      "members": "enc1:hf/FjP/JysPKiM3eX5OYt9SIoIvn/I7czQ=="
+    },
+    {
+      "id": "080",
+      "name": "みなしごハッチ",
+      "members": "enc1:iNHgg/zdyvPdiMTkX5OFmNWDhIrz84z7/wGN2eKMxcKTnoLVjq0="
+    },
+    {
+      "id": "081",
+      "name": "ややえんぺらー",
+      "members": "enc1:idfmjuzDyOHciM3TX5CdvdaWvojjzEeNwYyA19eA9eeRlK0="
+    },
+    {
+      "id": "082",
+      "name": "tkwk",
+      "members": "enc1:isTVg+/+yvjviM3aX5KGi9i2sonV8I330w=="
+    },
+    {
+      "id": "083",
+      "name": "海コブラ",
+      "members": "enc1:iNDRgunayNraiNbjX5CdvdaGkIrK/I/Q8g=="
+    },
+    {
+      "id": "084",
+      "name": "チームMT",
+      "members": "enc1:idX4guj3ydDRidbalsyeHtSIoInX5ozU7cjMw0GP4sORl6fXopeKzMRHjdGHjdjcjtHjkIOu"
+    },
+    {
+      "id": "085",
+      "name": "こあらくらぶチームC",
+      "members": "enc1:i/LljffVxOnMiPr9X5Cfm9+apIvw5o/V5AGN4OCO4MOcrYs="
+    },
+    {
+      "id": "086",
+      "name": "伊藤家",
+      "members": "enc1:idPmg/zdydHsitf6lti9HtSOv4X4yI/R4Q=="
+    },
+    {
+      "id": "087",
+      "name": "善福寺みどりクラブ",
+      "members": "enc1:iOXMg/zdyvzYi9zDX5CwsNemhYjW1I/T+QGBxdGA1N6RkKPYjqFBifL8jOWyjczlRZ3r38SxmNSixIjY6w=="
+    },
+    {
+      "id": "088",
+      "name": "MASA1.M.C①",
+      "members": "enc1:i/L9j9PzxPPsidH0X5GVn9iCgor/6o3f3A=="
+    },
+    {
+      "id": "089",
+      "name": "CCB48",
+      "members": "enc1:i/H7jd7QxdT9QYDf65OEudmSiYv380eD3JKN2NyP7cect7Q="
+    },
+    {
+      "id": "090",
+      "name": "だいごろり・おさひさ",
+      "members": "enc1:idPmg/zdyOnMidPOX5yrv9m0pYX8wkeM0pSM0OiB9eWQvrsc1a7Dhtf5jv2Hjc3K"
+    },
+    {
+      "id": "091",
+      "name": "社会科見学",
+      "members": "enc1:idX4jub4yN35hfraX5yGq9WHqY7u+Yjq0c7p1kGO4MOSq7jVrpg="
+    },
+    {
+      "id": "092",
+      "name": "SÖY.J",
+      "members": "enc1:iP/ljP/JxMrGi9jEX5Ccg9aumYvSyI/T+Q=="
+    },
+    {
+      "id": "093",
+      "name": "桜台ネイバーズ",
+      "members": "enc1:iOnpjsv5yPvbidDrX5GVstavvIrgzILs9QGO/sSMw+6Qv77VnLo="
+    },
+    {
+      "id": "094",
+      "name": "市松モルック部",
+      "members": "enc1:iN3UjP/JysHTQYzFwpGVn9mrjUGK8emM7Z2N4Ng="
+    },
+    {
+      "id": "095",
+      "name": "ポッチャリ パラダイス",
+      "members": "enc1:hPL+jffRyOfbQY/M0p2TiNW2n4rR4g=="
+    },
+    {
+      "id": "096",
+      "name": "ブンぽこチャンネル",
+      "members": "enc1:idfmjP/Jy/7ui/H6X5CTgdSIoIX24ozO3A=="
+    },
+    {
+      "id": "097",
+      "name": "わっしょいモルック",
+      "members": "enc1:ivDfjP/JyOP0i/D3X5CJldm1u4TY1Y7I0g=="
+    },
+    {
+      "id": "098",
+      "name": "純豆腐",
+      "members": "enc1:iODIjffVydLHi9jEX52dhdW9lovq4o/S8snT4kGM8f2SuYLZkrmIy8Y="
+    },
+    {
+      "id": "099",
+      "name": "チーム三陽A",
+      "members": "enc1:hNvEj9HsxfrViObMX5GXp9mwv4r02IPX5A=="
+    },
+    {
+      "id": "100",
+      "name": "スーパープラス",
+      "members": "enc1:iM/sj9fBxcnlQYDp4ZCcg9awlUGGyvKD3JKN6MiP/OM="
+    },
+    {
+      "id": "101",
+      "name": "ジンギスカーン",
+      "members": "enc1:hOHgjP/JyvT2iPnKX5yjvtemhYrz84PK2g=="
+    },
+    {
+      "id": "102",
+      "name": "関東藩士モルッカーズ",
+      "members": "enc1:ivDfjP/Jy/HGiMTkX5CgtdWFqIvY3w=="
+    },
+    {
+      "id": "103",
+      "name": "B.M.bop",
+      "members": "enc1:isfCjP/Jy93eQYzy9p26ltetkIjX4EeM4qeB6/yPxuqQgJE="
+    },
+    {
+      "id": "104",
+      "name": "やまもとハピバ倶楽部",
+      "members": "enc1:idPmjfbIyPrlidbVX5Ccg9aumYjA94/S8gGOyfqO4MOQkJvVl70="
+    },
+    {
+      "id": "105",
+      "name": "大喜利",
+      "members": "enc1:isPMjffVy9/aidP4X5GQotOysIvzxI7F9snS5UGP6eKSuYLXjaGJ1+yN9+4="
+    },
+    {
+      "id": "106",
+      "name": "Wood Be More Luck",
+      "members": "enc1:iN3NjffVyNLeiM3emvajHtaavojgz4zV98Tv5UGPxsCQo63UirWL6tpHjsmijdjcj//SWcubu9SpwYjS5Y/Eng=="
+    },
+    {
+      "id": "107",
+      "name": "ゴナン",
+      "members": "enc1:hMT0jP/Jytf9iM3eX52ni9aMkYTuyY/Q8g=="
+    },
+    {
+      "id": "108",
+      "name": "やがぴぃ",
+      "members": "enc1:ivvcj9PUyvjLi//jX5KLvdemhY7u3ojq8s7q4g=="
+    },
+    {
+      "id": "109",
+      "name": "日比谷モルッククラブ",
+      "members": "enc1:hNLmg/zdytbni9vtX5yMldWqvIjB8A=="
+    },
+    {
+      "id": "110",
+      "name": "big forest",
+      "members": "enc1:heL+jffRyvjviMTkX5CTvtilkYjq74PX5A=="
+    },
+    {
+      "id": "111",
+      "name": "モルヤーク",
+      "members": "enc1:i8viguz3yOfihM/tmvKhHtaKsIvf2ILRwsXo30GA3+uTsZrTs5uO7eaOxuk="
+    },
+    {
+      "id": "112",
+      "name": "パーコーメン",
+      "members": "enc1:iN7djP/JyO/liN7FX5CDnNiFmov6yoPsygGAzNKP192QiZXYh4JBi9H7gv6jjdDRjPHj"
+    },
+    {
+      "id": "113",
+      "name": "ホクアツシンゲン",
+      "members": "enc1:isjnjP/JyOnMiObGX5OfgdavpIjq5YLw/QGB4dmP6NuTrrXVjaI="
+    },
+    {
+      "id": "114",
+      "name": "運営チーム",
+      "members": "enc1:LEMu"
+    }
+  ],
+  "teamsUpdatedAt": "2026-12-10T05:11:04.505Z",
   "eventPeriodStart": "2026-12-12T08:30",
   "eventPeriodEnd": "2026-12-12T17:00",
   "receptionPw": "3513",
