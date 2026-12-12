@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:58:29.200Z",
+  "updatedAt": "2026-12-12T07:44:26.461Z",
   "eventCode": "0018",
   "rounds": [
     {
@@ -406,7 +406,7 @@
           "team1": "PHÖENIXXX A.T",
           "team2": "chee!",
           "win1": false,
-          "win2": false
+          "win2": true
         }
       ]
     }
