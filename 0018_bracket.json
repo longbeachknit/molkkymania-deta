@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:18:25.225Z",
+  "updatedAt": "2026-12-12T05:10:24.413Z",
   "eventCode": "0018",
   "rounds": [
     {
@@ -360,22 +360,39 @@
           "team1": "",
           "team2": "PHÖENIXXX A.T",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "Team Kiitos",
+          "team2": "海コブラ",
+          "win1": false,
+          "win2": true
+        },
+        {
+          "team1": "chee!",
+          "team2": "​ゆーーだい頼み",
+          "win1": true,
+          "win2": false
+        },
+        {
+          "team1": "闇の炎に抱かれて消えろ！",
+          "team2": "L-THINKS",
+          "win1": false,
+          "win2": true
+        }
+      ]
+    },
+    {
+      "name": "準決勝",
+      "matches": [
+        {
+          "team1": "PHÖENIXXX A.T",
           "team2": "海コブラ",
           "win1": false,
           "win2": false
         },
         {
           "team1": "chee!",
-          "team2": "​ゆーーだい頼み",
-          "win1": false,
-          "win2": false
-        },
-        {
-          "team1": "闇の炎に抱かれて消えろ！",
           "team2": "L-THINKS",
           "win1": false,
           "win2": false
