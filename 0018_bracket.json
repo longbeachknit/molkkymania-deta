@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:34:43.867Z",
+  "updatedAt": "2026-12-12T02:15:53.039Z",
   "eventCode": "0018",
   "rounds": [
     {
@@ -8,191 +8,292 @@
         {
           "team1": "かず＆なお",
           "team2": "青春学園",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "伊藤家",
           "team2": "湘南カヴェリ",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "ihana",
           "team2": "猛Look",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "Yötora-bell",
           "team2": "大喜利",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "ブルートップ",
           "team2": "大爆発（ダイナマイト）",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "純豆腐",
           "team2": "SISU_Y.E",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "PHÖENIXXX A.T",
           "team2": "モルック兄弟",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "増野良雄",
           "team2": "Vモル",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "Team Kiitos",
           "team2": "ブンぽこチャンネル",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "OTZ",
           "team2": "高弾道推奨委員会",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "ゴナン",
           "team2": "みゆみ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "一本道",
           "team2": "わっしょいモルック",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "海コブラ",
           "team2": "SAKURAN333ロウリュ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ブラッキーズYO",
           "team2": "ま組のひと",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "モルヤーク",
           "team2": "浦安鉄筋兄弟",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "POLPOL.NOMAD",
           "team2": "TT",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "chee!",
           "team2": "CLÁSSICO",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "NEXT GENERATION",
           "team2": "B.M.bop",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "B.M.apx",
           "team2": "柳川クリエイト",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ゲノム団",
           "team2": "社会科見学",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "​ゆーーだい頼み",
           "team2": "青熊",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "善福寺みどりクラブ",
           "team2": "みなしごハッチ",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "ホクアツシンゲン",
           "team2": "GRATEFUL T.Y.Y.Y",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "sfida",
           "team2": "Cobra Fangs",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "SAKURAN333 マヨネーズ",
           "team2": "big forest",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "65BRG",
           "team2": "ジンギスカーン",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "日限山と俺らとモルックと②",
           "team2": "TEAM AKD",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "アルペジオ",
           "team2": "闇の炎に抱かれて消えろ！",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "国士無双 十三面待ち",
           "team2": "HRD なげなん",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ややえんぺらー",
           "team2": "SÖY.J",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "SHIP B",
           "team2": "tkwk",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "桜台ネイバーズ",
+          "team2": "L-THINKS",
+          "win1": false,
+          "win2": true
+        }
+      ]
+    },
+    {
+      "name": "2回戦",
+      "matches": [
+        {
+          "team1": "かず＆なお",
+          "team2": "湘南カヴェリ",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "猛Look",
+          "team2": "大喜利",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "ブルートップ",
+          "team2": "SISU_Y.E",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "PHÖENIXXX A.T",
+          "team2": "増野良雄",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "Team Kiitos",
+          "team2": "高弾道推奨委員会",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "ゴナン",
+          "team2": "一本道",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "海コブラ",
+          "team2": "ま組のひと",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "浦安鉄筋兄弟",
+          "team2": "POLPOL.NOMAD",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "chee!",
+          "team2": "NEXT GENERATION",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "B.M.apx",
+          "team2": "社会科見学",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "​ゆーーだい頼み",
+          "team2": "みなしごハッチ",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "GRATEFUL T.Y.Y.Y",
+          "team2": "sfida",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "SAKURAN333 マヨネーズ",
+          "team2": "65BRG",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "TEAM AKD",
+          "team2": "闇の炎に抱かれて消えろ！",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "国士無双 十三面待ち",
+          "team2": "SÖY.J",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "tkwk",
           "team2": "L-THINKS",
           "win1": false,
           "win2": false
