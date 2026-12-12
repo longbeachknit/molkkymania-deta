@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:22:13.287Z",
+  "updatedAt": "2026-12-12T04:08:40.134Z",
   "eventCode": "0018",
   "rounds": [
     {
@@ -307,46 +307,75 @@
           "team1": "かず＆なお",
           "team2": "猛Look",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "SISU_Y.E",
           "team2": "PHÖENIXXX A.T",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "Team Kiitos",
           "team2": "一本道",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "海コブラ",
           "team2": "POLPOL.NOMAD",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "chee!",
           "team2": "社会科見学",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "​ゆーーだい頼み",
           "team2": "GRATEFUL T.Y.Y.Y",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "SAKURAN333 マヨネーズ",
           "team2": "闇の炎に抱かれて消えろ！",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "SÖY.J",
+          "team2": "L-THINKS",
+          "win1": false,
+          "win2": true
+        }
+      ]
+    },
+    {
+      "name": "4回戦",
+      "matches": [
+        {
+          "team1": "",
+          "team2": "PHÖENIXXX A.T",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "Team Kiitos",
+          "team2": "海コブラ",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "chee!",
+          "team2": "​ゆーーだい頼み",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "闇の炎に抱かれて消えろ！",
           "team2": "L-THINKS",
           "win1": false,
           "win2": false
