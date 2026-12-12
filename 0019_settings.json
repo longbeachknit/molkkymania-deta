@@ -693,10 +693,6 @@
     ],
     "legend": [
       {
-        "label": "表裏",
-        "color": "gray"
-      },
-      {
         "label": "3先",
         "color": "pink"
       },
@@ -754,7 +750,12 @@
         ]
       }
     ],
-    "colors": {},
+    "colors": {
+      "決勝トーナメント": "pink",
+      "5位タイトーナメント": "green",
+      "15位タイトーナメント": "green",
+      "交流戦": "green"
+    },
     "loseArrows": {
       "決勝トーナメント@4": false
     },
@@ -803,5 +804,5 @@
     "labelBottom": "丸子橋"
   },
   "folderName": "シングルス",
-  "publishedAt": "2026-12-12T08:03:02.283Z"
+  "publishedAt": "2026-12-12T08:45:47.420Z"
 }
