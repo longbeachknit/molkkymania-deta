@@ -236,8 +236,419 @@
       "round": "2回戦"
     }
   ],
-  "teams": [],
-  "teamsUpdatedAt": "",
+  "teams": [
+    {
+      "id": "001",
+      "name": "ちゃちゃまる。",
+      "members": "enc1:i8zCjvn1ydPK"
+    },
+    {
+      "id": "002",
+      "name": "むつき",
+      "members": "enc1:i9DdjfbHy/DEiPbO"
+    },
+    {
+      "id": "003",
+      "name": "ヒロシ",
+      "members": "enc1:isryjP/Jy93AiNbj"
+    },
+    {
+      "id": "004",
+      "name": "ゆーーだい",
+      "members": "enc1:idfmjtLKxPPtiM3T"
+    },
+    {
+      "id": "005",
+      "name": "あめちゃん",
+      "members": "enc1:hPTEjsXXytbni/DOl86O"
+    },
+    {
+      "id": "006",
+      "name": "ひの",
+      "members": "enc1:i/jJguz3yN/O"
+    },
+    {
+      "id": "007",
+      "name": "さにー",
+      "members": "enc1:i9fpjdvNyMzDhPDJ"
+    },
+    {
+      "id": "008",
+      "name": "さふぃ",
+      "members": "enc1:iP/ljP/JydDpiM3f"
+    },
+    {
+      "id": "009",
+      "name": "ヨム",
+      "members": "enc1:iN/jguz3xPPthMrv"
+    },
+    {
+      "id": "010",
+      "name": "くっちゃん",
+      "members": "enc1:iNDRgunayNraiNbj"
+    },
+    {
+      "id": "011",
+      "name": "いわちゃん",
+      "members": "enc1:iN3Fj9Pyydb4hdXpmtS4"
+    },
+    {
+      "id": "012",
+      "name": "すみ",
+      "members": "enc1:hcj+jffVyPrliObG"
+    },
+    {
+      "id": "013",
+      "name": "そーちゃん",
+      "members": "enc1:idfmjuzDyOHciM3T"
+    },
+    {
+      "id": "014",
+      "name": "のじ",
+      "members": "enc1:i/fzguz3ys35iObM"
+    },
+    {
+      "id": "015",
+      "name": "晴途",
+      "members": "enc1:idfBjfboy/HdhOng"
+    },
+    {
+      "id": "016",
+      "name": "オリバー熊男",
+      "members": "enc1:iN/jguz3yvjgiv3r"
+    },
+    {
+      "id": "017",
+      "name": "ダイアナ",
+      "members": "enc1:i9fNg9XDzunHjujqkPSS"
+    },
+    {
+      "id": "018",
+      "name": "シンイチ",
+      "members": "enc1:juzmiOnSzurDjuvDkPae0bKW1u7uj+jGmq/O"
+    },
+    {
+      "id": "019",
+      "name": "内田耕平",
+      "members": "enc1:iOnpjP/Jxej8iNDH"
+    },
+    {
+      "id": "020",
+      "name": "ナッチャン",
+      "members": "enc1:idPmg/zdyMzmiM3T"
+    },
+    {
+      "id": "021",
+      "name": "宮内幸雄",
+      "members": "enc1:iMHCju38yNHRhPLw"
+    },
+    {
+      "id": "022",
+      "name": "松永英二",
+      "members": "enc1:i/LSjdvBxePYidP4"
+    },
+    {
+      "id": "023",
+      "name": "ワザー",
+      "members": "enc1:hezNjcr6y9rLi8HN"
+    },
+    {
+      "id": "024",
+      "name": "晴途",
+      "members": "enc1:idfBjfboy/HdhOng"
+    },
+    {
+      "id": "025",
+      "name": "gaku",
+      "members": "enc1:iMvLjuzDyNra"
+    },
+    {
+      "id": "026",
+      "name": "小岩のゼキオ",
+      "members": "enc1:iN/jgv3byNjvidPO"
+    },
+    {
+      "id": "027",
+      "name": "jaja｜カクシトイスタ貝塚",
+      "members": "enc1:i/fJjtzkxdvLidL/"
+    },
+    {
+      "id": "028",
+      "name": "武",
+      "members": "enc1:i87wj9Hsy8XPiNTS"
+    },
+    {
+      "id": "029",
+      "name": "koma",
+      "members": "enc1:iN/jjfbHyOzDi//j"
+    },
+    {
+      "id": "030",
+      "name": "ゆうだい",
+      "members": "enc1:hd7mjdjwxPPtiM3T"
+    },
+    {
+      "id": "031",
+      "name": "YJ",
+      "members": "enc1:idX5jd7fytz9idH0"
+    },
+    {
+      "id": "032",
+      "name": "SÖ",
+      "members": "enc1:iP/ljP/JxMrGi9jE"
+    },
+    {
+      "id": "033",
+      "name": "つな",
+      "members": "enc1:iN/jj9L8ydf0hPLwl86m"
+    },
+    {
+      "id": "034",
+      "name": "norico",
+      "members": "enc1:idTmj9HsyO3RiMTk"
+    },
+    {
+      "id": "035",
+      "name": "信玄",
+      "members": "enc1:isjnjP/JyOnMiObG"
+    },
+    {
+      "id": "036",
+      "name": "かわい",
+      "members": "enc1:i93fjvvxydLHiPv4"
+    },
+    {
+      "id": "037",
+      "name": "あきお",
+      "members": "enc1:idfBju38y/Dniv3D"
+    },
+    {
+      "id": "038",
+      "name": "ゴンザレス",
+      "members": "enc1:iO/ljP/JydX4ivXr"
+    },
+    {
+      "id": "039",
+      "name": "みかん",
+      "members": "enc1:hfjIjcjXytbnhO74"
+    },
+    {
+      "id": "040",
+      "name": "スズケン",
+      "members": "enc1:hOfYjffRyOnMiM3emvaj"
+    },
+    {
+      "id": "041",
+      "name": "オジ",
+      "members": "enc1:hfzCjtnYyOPui8HN"
+    },
+    {
+      "id": "042",
+      "name": "雅季っ",
+      "members": "enc1:hPrbg9vOyN/0hPLxltiO"
+    },
+    {
+      "id": "043",
+      "name": "もる助",
+      "members": "enc1:idPmg/zdyNLeidL/"
+    },
+    {
+      "id": "044",
+      "name": "ようこもり",
+      "members": "enc1:i8zCg/rwyMX5"
+    },
+    {
+      "id": "045",
+      "name": "ばたはち",
+      "members": "enc1:i93fjMDWxPHRidPO"
+    },
+    {
+      "id": "046",
+      "name": "古田優弥",
+      "members": "enc1:iODIjP/JyOzDiNXR"
+    },
+    {
+      "id": "047",
+      "name": "ヤマジュン",
+      "members": "enc1:iN7djffVy9XNidH0"
+    },
+    {
+      "id": "048",
+      "name": "たくみ",
+      "members": "enc1:iN/jjc/yyOTJ"
+    },
+    {
+      "id": "049",
+      "name": "ひで",
+      "members": "enc1:hdD9g/zdys/pidb+"
+    },
+    {
+      "id": "050",
+      "name": "コニー",
+      "members": "enc1:iN/jg87GyO/liM3e"
+    },
+    {
+      "id": "051",
+      "name": "kz",
+      "members": "enc1:heDmjvfJyPrliNDM"
+    },
+    {
+      "id": "052",
+      "name": "スイ",
+      "members": "enc1:i/LljffVy/DrivbW"
+    },
+    {
+      "id": "053",
+      "name": "あみぽ",
+      "members": "enc1:isTVg+/+ydL1i/Xe"
+    },
+    {
+      "id": "054",
+      "name": "スギタカ",
+      "members": "enc1:i/Lljt/3xPLv"
+    },
+    {
+      "id": "055",
+      "name": "キコ",
+      "members": "enc1:ivbRjtrIyPrlhdXp"
+    },
+    {
+      "id": "056",
+      "name": "ひとみぃ",
+      "members": "enc1:idfBjfboydPoitf6"
+    },
+    {
+      "id": "057",
+      "name": "ホク",
+      "members": "enc1:i93fjfboyO3ghPLw"
+    },
+    {
+      "id": "058",
+      "name": "竹脇理央",
+      "members": "enc1:isTVg+/+yvjviM3a"
+    },
+    {
+      "id": "059",
+      "name": "まったく",
+      "members": "enc1:i/LSjffVy+P6isrc"
+    },
+    {
+      "id": "060",
+      "name": "齊藤昌也（Valo Molkky）",
+      "members": "enc1:hNLmg/zdy/DlidDr"
+    },
+    {
+      "id": "061",
+      "name": "どらごん",
+      "members": "enc1:i9bDjffVxPLviM3e"
+    },
+    {
+      "id": "062",
+      "name": "どぅ",
+      "members": "enc1:iMHlg/zdxOTF"
+    },
+    {
+      "id": "063",
+      "name": "おちゃまる。",
+      "members": "enc1:hf/RjvvxyOHy"
+    },
+    {
+      "id": "064",
+      "name": "齋藤一陽",
+      "members": "enc1:idX4jub4yN35hfra"
+    },
+    {
+      "id": "065",
+      "name": "kage",
+      "members": "enc1:iMvGjP/Jy/Dli/Db"
+    },
+    {
+      "id": "066",
+      "name": "さくT",
+      "members": "enc1:idL8g/zdyPrbi9rE"
+    },
+    {
+      "id": "067",
+      "name": "おっく",
+      "members": "enc1:iMrJjfboyNjzidD/"
+    },
+    {
+      "id": "068",
+      "name": "クマ",
+      "members": "enc1:iunmg9vOy/DEiObG"
+    },
+    {
+      "id": "069",
+      "name": "DIO",
+      "members": "enc1:hOfYjffRys/piv3D"
+    },
+    {
+      "id": "070",
+      "name": "あっくん",
+      "members": "enc1:i/nlg/zdy/DEi93/"
+    },
+    {
+      "id": "071",
+      "name": "meg.",
+      "members": "enc1:iN/jjtzky+nc"
+    },
+    {
+      "id": "072",
+      "name": "マスラオ",
+      "members": "enc1:iOL7jtjPyNLeidH0"
+    },
+    {
+      "id": "073",
+      "name": "ナカムラ毎途",
+      "members": "enc1:idfBjfboy8fnhOng"
+    },
+    {
+      "id": "074",
+      "name": "オカジ",
+      "members": "enc1:iN3NjffVyMzOidL/"
+    },
+    {
+      "id": "075",
+      "name": "ゆめこ",
+      "members": "enc1:i9/Yguz3yMzLiMTk"
+    },
+    {
+      "id": "076",
+      "name": "こじま",
+      "members": "enc1:iMvLjtjPy+P6idDr"
+    },
+    {
+      "id": "077",
+      "name": "さんさん",
+      "members": "enc1:hcTjg8PTxOvBiM3emuyQ"
+    },
+    {
+      "id": "078",
+      "name": "タケトラ",
+      "members": "enc1:idX5j9PzyOHyiNbj"
+    },
+    {
+      "id": "079",
+      "name": "minami",
+      "members": "enc1:iOL7jPDNydLT"
+    },
+    {
+      "id": "080",
+      "name": "あつき",
+      "members": "enc1:iND7g9j5yO3siMTX"
+    },
+    {
+      "id": "081",
+      "name": "とみー",
+      "members": "enc1:it/7jfLDydH2"
+    },
+    {
+      "id": "082",
+      "name": "ささひろ",
+      "members": "enc1:idL8iOv8y/TBi9zdlsyV"
+    }
+  ],
+  "teamsUpdatedAt": "2026-12-12T07:59:25.555Z",
   "eventPeriodStart": "2026-12-13T08:00",
   "eventPeriodEnd": "2026-12-13T17:00",
   "receptionPw": "0401",
