@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:49:14.409Z",
+  "updatedAt": "2026-12-12T05:58:29.200Z",
   "eventCode": "0018",
   "rounds": [
     {
@@ -388,12 +388,23 @@
         {
           "team1": "PHÖENIXXX A.T",
           "team2": "海コブラ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "chee!",
           "team2": "L-THINKS",
+          "win1": true,
+          "win2": false
+        }
+      ]
+    },
+    {
+      "name": "決勝",
+      "matches": [
+        {
+          "team1": "PHÖENIXXX A.T",
+          "team2": "chee!",
           "win1": false,
           "win2": false
         }
