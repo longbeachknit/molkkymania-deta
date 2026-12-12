@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:15:53.039Z",
+  "updatedAt": "2026-12-12T03:15:49.716Z",
   "eventCode": "0018",
   "rounds": [
     {
@@ -205,95 +205,148 @@
         {
           "team1": "かず＆なお",
           "team2": "湘南カヴェリ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "猛Look",
           "team2": "大喜利",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ブルートップ",
           "team2": "SISU_Y.E",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "PHÖENIXXX A.T",
           "team2": "増野良雄",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "Team Kiitos",
           "team2": "高弾道推奨委員会",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ゴナン",
           "team2": "一本道",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "海コブラ",
           "team2": "ま組のひと",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "浦安鉄筋兄弟",
           "team2": "POLPOL.NOMAD",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "chee!",
           "team2": "NEXT GENERATION",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "B.M.apx",
           "team2": "社会科見学",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "​ゆーーだい頼み",
           "team2": "みなしごハッチ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "GRATEFUL T.Y.Y.Y",
           "team2": "sfida",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "SAKURAN333 マヨネーズ",
           "team2": "65BRG",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "TEAM AKD",
           "team2": "闇の炎に抱かれて消えろ！",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "国士無双 十三面待ち",
           "team2": "SÖY.J",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "tkwk",
+          "team2": "L-THINKS",
+          "win1": false,
+          "win2": true
+        }
+      ]
+    },
+    {
+      "name": "3回戦",
+      "matches": [
+        {
+          "team1": "かず＆なお",
+          "team2": "猛Look",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "SISU_Y.E",
+          "team2": "PHÖENIXXX A.T",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "Team Kiitos",
+          "team2": "一本道",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "海コブラ",
+          "team2": "POLPOL.NOMAD",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "chee!",
+          "team2": "社会科見学",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "​ゆーーだい頼み",
+          "team2": "GRATEFUL T.Y.Y.Y",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "SAKURAN333 マヨネーズ",
+          "team2": "闇の炎に抱かれて消えろ！",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "SÖY.J",
           "team2": "L-THINKS",
           "win1": false,
           "win2": false
