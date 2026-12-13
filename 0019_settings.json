@@ -549,8 +549,8 @@
     },
     {
       "id": "063",
-      "name": "おちゃまる。",
-      "members": "enc1:hf/RjvvxyOHy"
+      "name": "運営チーム",
+      "members": "enc1:LA=="
     },
     {
       "id": "064",
@@ -648,7 +648,7 @@
       "members": "enc1:idL8iOv8y/TBi9zdlsyV"
     }
   ],
-  "teamsUpdatedAt": "2026-12-12T21:07:39.537Z",
+  "teamsUpdatedAt": "2026-12-13T01:14:55.835Z",
   "eventPeriodStart": "2026-12-13T08:00",
   "eventPeriodEnd": "2026-12-13T17:00",
   "receptionPw": "0401",
