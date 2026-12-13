@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:58:16.018Z",
+  "updatedAt": "2026-12-13T03:51:26.720Z",
   "eventCode": "0019",
   "rounds": [
     {
@@ -306,47 +306,76 @@
         {
           "team1": "小岩のゼキオ",
           "team2": "かわい",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "上田健太郎",
           "team2": "さにー",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "さふぃ",
           "team2": "内田耕平",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ゆーーだい",
           "team2": "さんさん",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "竹脇理央",
           "team2": "ヒロシ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "すみ",
           "team2": "そーちゃん",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "齋藤一陽",
           "team2": "晴途",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "SÖ",
+          "team2": "あきお",
+          "win1": false,
+          "win2": true
+        }
+      ]
+    },
+    {
+      "name": "4回戦選手名",
+      "matches": [
+        {
+          "team1": "",
+          "team2": "上田健太郎",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "さふぃ",
+          "team2": "さんさん",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "竹脇理央",
+          "team2": "すみ",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "齋藤一陽",
           "team2": "あきお",
           "win1": false,
           "win2": false
