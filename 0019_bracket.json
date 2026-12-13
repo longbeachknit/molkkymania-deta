@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:56:04.929Z",
+  "updatedAt": "2026-12-13T04:47:56.791Z",
   "eventCode": "0019",
   "rounds": [
     {
@@ -359,24 +359,41 @@
         {
           "team1": "",
           "team2": "上田健太郎",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "さふぃ",
           "team2": "さんさん",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "竹脇理央",
           "team2": "すみ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "齋藤一陽",
           "team2": "あきお",
+          "win1": true,
+          "win2": false
+        }
+      ]
+    },
+    {
+      "name": "準決勝選手名",
+      "matches": [
+        {
+          "team1": "小岩のゼキオ",
+          "team2": "さんさん",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "竹脇理央",
+          "team2": "齋藤一陽",
           "win1": false,
           "win2": false
         }
