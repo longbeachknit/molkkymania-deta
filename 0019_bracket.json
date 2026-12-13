@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:16:21.346Z",
+  "updatedAt": "2026-12-13T02:08:49.849Z",
   "eventCode": "0019",
   "rounds": [
     {
@@ -8,191 +8,292 @@
         {
           "team1": "jaja｜カクシトイスタ貝塚",
           "team2": "あみぽ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "kz",
           "team2": "小岩のゼキオ",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "いわちゃん",
           "team2": "スズケン",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "信玄",
           "team2": "かわい",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "スイ",
           "team2": "ようこもり",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ひとみぃ",
           "team2": "上田健太郎",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "norico",
           "team2": "宮内幸雄",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "kage",
           "team2": "さにー",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "あつき",
           "team2": "minami",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "むつき",
           "team2": "さふぃ",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "内田耕平",
           "team2": "オリバー熊男",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "とみー",
           "team2": "もる助",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "ゆーーだい",
           "team2": "YJ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "オカジ",
           "team2": "meg.",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "のじ",
           "team2": "たくみ",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "武",
           "team2": "さんさん",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "竹脇理央",
           "team2": "オジ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "古田優弥",
           "team2": "さくT",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ホク",
           "team2": "ヨム",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "ヒロシ",
           "team2": "松永英二",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "おっく",
           "team2": "スギタカ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "すみ",
           "team2": "マスラオ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "あっくん",
           "team2": "そーちゃん",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "くっちゃん",
           "team2": "ナッチャン",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "齋藤一陽",
           "team2": "ひの",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ゴンザレス",
           "team2": "ヤマジュン",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "どらごん",
           "team2": "ゆめこ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "晴途",
           "team2": "キコ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "SÖ",
           "team2": "koma",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "雅季っ",
           "team2": "ゆうだい",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ナカムラ毎途",
           "team2": "こじま",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ひで",
+          "team2": "あきお",
+          "win1": false,
+          "win2": true
+        }
+      ]
+    },
+    {
+      "name": "2回戦選手名",
+      "matches": [
+        {
+          "team1": "jaja｜カクシトイスタ貝塚",
+          "team2": "小岩のゼキオ",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "いわちゃん",
+          "team2": "かわい",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "スイ",
+          "team2": "上田健太郎",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "宮内幸雄",
+          "team2": "さにー",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "あつき",
+          "team2": "さふぃ",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "内田耕平",
+          "team2": "もる助",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "ゆーーだい",
+          "team2": "meg.",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "たくみ",
+          "team2": "さんさん",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "竹脇理央",
+          "team2": "古田優弥",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "ヨム",
+          "team2": "ヒロシ",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "おっく",
+          "team2": "すみ",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "そーちゃん",
+          "team2": "くっちゃん",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "齋藤一陽",
+          "team2": "ヤマジュン",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "どらごん",
+          "team2": "晴途",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "SÖ",
+          "team2": "雅季っ",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "ナカムラ毎途",
           "team2": "あきお",
           "win1": false,
           "win2": false
