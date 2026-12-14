@@ -1,5 +1,5 @@
 {
-  "venueCode": "01",
+  "venueCode": "99",
   "eventCode": "9990",
   "eventName": "【テンプレ】対戦表B(32)_OSSver_5位タイ6チーム版",
   "displayName": "",
@@ -282,23 +282,10 @@
     "cellColors": {}
   },
   "venue": {
-    "code": "01",
-    "name": "川崎",
-    "themeColor": "#1E88E5",
-    "detail": {
-      "notes": [],
-      "rules": "",
-      "access": "東急東横線「新丸子駅」　徒歩10分",
-      "mapUrl": "https://maps.app.goo.gl/Qy2DZ57eAdDjfB5RA",
-      "toilet": "会場の下流側と上流側にそれぞれトイレあり。",
-      "address": "神奈川県川崎市中原区上丸子八幡町",
-      "garbage": "ゴミは各自でのお持ち帰りをお願い申し上げます。",
-      "parking": "会場近くに「丸子橋河川敷駐車場」あり。料金は1000円、開場時間は6時～18時半（4/1～10月末日）、6時～16時半（11/1～3月末日）",
-      "smoking": "河川敷内は全面禁煙です。",
-      "sections": [],
-      "mapImageUrl": "https://app.molkky.co.jp/maps/488d24ed02c27fbe.jpg",
-      "locationName": "丸子橋第一広場"
-    }
+    "code": "99",
+    "name": "その他",
+    "themeColor": "",
+    "detail": {}
   },
   "categoryCode": "01",
   "category": {
@@ -322,5 +309,5 @@
     }
   },
   "folderName": "",
-  "publishedAt": "2026-12-14T07:16:56.116Z"
+  "publishedAt": "2026-12-14T07:17:27.760Z"
 }
