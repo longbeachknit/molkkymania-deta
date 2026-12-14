@@ -1,0 +1,326 @@
+{
+  "venueCode": "01",
+  "eventCode": "0020",
+  "eventName": "第2回野村総合研究所従業員組合モルック大会",
+  "displayName": "第2回\n野村総合研究所\n従業員組合モルック大会",
+  "gasUrl": "https://script.google.com/macros/s/AKfycbyNt7fEk0sqF2KcnRtM5STQl6Ej3U1GHWOvnQZzuX5--yqlx-wc2IFobIhxWEy9A5gr/exec",
+  "sheetUrl": "https://docs.google.com/spreadsheets/d/1p4wzHZOkL6mHvlitOnM-zv7rl-0PJgc-1CkoAFmvoxI/edit?usp=sharing",
+  "priority": "tournament",
+  "matchType": "team",
+  "hasPrelim": false,
+  "receptionMembers": true,
+  "receptionType": "contract",
+  "receptionPwOff": false,
+  "practiceMode": false,
+  "privateOnly": true,
+  "privatePwHash": "3086d01dacf998f33814156d6073dc3f8de6fadf2c2fa9913c9505911f6e5733",
+  "nameMode": "nickname",
+  "matchRules": [
+    {
+      "code": "01",
+      "name": "第1試合",
+      "fmt": "best2",
+      "turnLimit": 10,
+      "playerMin": 2,
+      "playerMax": 4
+    },
+    {
+      "code": "02",
+      "name": "第2試合",
+      "fmt": "best2",
+      "turnLimit": 10,
+      "playerMin": 2,
+      "playerMax": 4
+    },
+    {
+      "code": "03",
+      "name": "第3試合",
+      "fmt": "best2",
+      "turnLimit": 10,
+      "playerMin": 2,
+      "playerMax": 4
+    },
+    {
+      "code": "04",
+      "name": "第4試合",
+      "fmt": "best2",
+      "turnLimit": 10,
+      "playerMin": 2,
+      "playerMax": 4
+    },
+    {
+      "code": "05",
+      "name": "第5試合",
+      "fmt": "best2",
+      "turnLimit": 10,
+      "playerMin": 2,
+      "playerMax": 4
+    }
+  ],
+  "tourneyRules": [
+    {
+      "code": "01",
+      "name": "決勝トーナメント",
+      "fmt": "best2",
+      "turnLimit": 10,
+      "playerMin": 2,
+      "playerMax": 4
+    },
+    {
+      "code": "02",
+      "name": "5位タイトーナメント",
+      "fmt": "best2",
+      "turnLimit": 10,
+      "playerMin": 2,
+      "playerMax": 4
+    },
+    {
+      "code": "03",
+      "name": "17位タイトーナメント",
+      "fmt": "best2",
+      "turnLimit": 10,
+      "playerMin": 2,
+      "playerMax": 4
+    },
+    {
+      "code": "04",
+      "name": "交流戦",
+      "fmt": "best2",
+      "turnLimit": 10,
+      "playerMin": 2,
+      "playerMax": 4
+    },
+    {
+      "code": "05",
+      "name": "不戦勝交流戦",
+      "fmt": "best2",
+      "turnLimit": 10,
+      "playerMin": 2,
+      "playerMax": 4
+    }
+  ],
+  "roundRules": [
+    {
+      "round": "1回戦",
+      "matchCode": "01",
+      "tourneyCode": "01"
+    },
+    {
+      "round": "2回戦",
+      "matchCode": "02",
+      "tourneyCode": "01"
+    },
+    {
+      "round": "3回戦",
+      "matchCode": "03",
+      "tourneyCode": "01"
+    },
+    {
+      "prio": "",
+      "round": "準決勝",
+      "matchCode": "04",
+      "tourneyCode": "01"
+    },
+    {
+      "prio": "",
+      "round": "決勝戦",
+      "matchCode": "05",
+      "tourneyCode": "01"
+    },
+    {
+      "round": "1回戦",
+      "matchCode": "02",
+      "tourneyCode": "02"
+    },
+    {
+      "round": "2回戦",
+      "matchCode": "03",
+      "tourneyCode": "02"
+    },
+    {
+      "prio": "",
+      "round": "5位タイ決定戦",
+      "matchCode": "04",
+      "tourneyCode": "02"
+    },
+    {
+      "round": "1回戦",
+      "matchCode": "03",
+      "tourneyCode": "03"
+    },
+    {
+      "prio": "",
+      "round": "17位タイ決定戦",
+      "matchCode": "04",
+      "tourneyCode": "03"
+    },
+    {
+      "prio": "",
+      "round": "①",
+      "matchCode": "04",
+      "tourneyCode": "04"
+    },
+    {
+      "prio": "",
+      "round": "①",
+      "matchCode": "01",
+      "tourneyCode": "05"
+    },
+    {
+      "prio": "",
+      "round": "②",
+      "matchCode": "02",
+      "tourneyCode": "05"
+    },
+    {
+      "prio": "",
+      "round": "③",
+      "matchCode": "03",
+      "tourneyCode": "05"
+    },
+    {
+      "prio": "",
+      "round": "④",
+      "matchCode": "04",
+      "tourneyCode": "05"
+    }
+  ],
+  "teams": [],
+  "teamsUpdatedAt": "",
+  "eventPeriodStart": "2026-12-19T09:00",
+  "eventPeriodEnd": "2026-12-19T18:00",
+  "receptionPw": "1965",
+  "bracketTeamCount": 32,
+  "bracket1Name": "決勝トーナメント",
+  "bracket2TeamCount": 0,
+  "bracket2Name": "Bトーナメント",
+  "exhibition": {
+    "enabled": false,
+    "count": 0,
+    "games": []
+  },
+  "advanceRules": [],
+  "systemChart": {
+    "enabled": true,
+    "cornerLabel": "",
+    "prelims": [],
+    "rowLabels": [
+      "第1試合",
+      "第2試合",
+      "第3試合",
+      "第4試合",
+      "第5試合"
+    ],
+    "legend": [
+      {
+        "label": "2先",
+        "color": "green"
+      }
+    ],
+    "columns": [
+      {
+        "name": "決勝トーナメント",
+        "startRow": 0,
+        "note": "",
+        "cells": [
+          "1回戦",
+          "2回戦",
+          "3回戦",
+          "準決勝",
+          "決勝戦"
+        ]
+      },
+      {
+        "name": "5位タイトーナメント",
+        "startRow": 1,
+        "note": "",
+        "cells": [
+          "1回戦",
+          "2回戦",
+          "5位タイ決定戦"
+        ]
+      },
+      {
+        "name": "17位タイトーナメント",
+        "startRow": 2,
+        "note": "",
+        "cells": [
+          "1回戦",
+          "17位タイ決定戦"
+        ]
+      },
+      {
+        "name": "交流戦",
+        "startRow": 3,
+        "note": "",
+        "cells": [
+          "①"
+        ]
+      },
+      {
+        "name": "不戦勝交流戦",
+        "startRow": 0,
+        "note": "",
+        "cells": [
+          "①",
+          "②",
+          "③",
+          "④"
+        ]
+      }
+    ],
+    "colors": {
+      "決勝トーナメント": "green",
+      "5位タイトーナメント": "green",
+      "17位タイトーナメント": "green",
+      "交流戦": "green",
+      "不戦勝交流戦": "green"
+    },
+    "loseArrows": {},
+    "loseTo": {},
+    "links": [],
+    "cellColors": {}
+  },
+  "venue": {
+    "code": "01",
+    "name": "川崎",
+    "themeColor": "#1E88E5",
+    "detail": {
+      "notes": [],
+      "rules": "",
+      "access": "東急東横線「新丸子駅」　徒歩10分",
+      "mapUrl": "https://maps.app.goo.gl/Qy2DZ57eAdDjfB5RA",
+      "toilet": "会場の下流側と上流側にそれぞれトイレあり。",
+      "address": "神奈川県川崎市中原区上丸子八幡町",
+      "garbage": "ゴミは各自でのお持ち帰りをお願い申し上げます。",
+      "parking": "会場近くに「丸子橋河川敷駐車場」あり。料金は1000円、開場時間は6時～18時半（4/1～10月末日）、6時～16時半（11/1～3月末日）",
+      "smoking": "河川敷内は全面禁煙です。",
+      "sections": [],
+      "mapImageUrl": "https://app.molkky.co.jp/maps/488d24ed02c27fbe.jpg",
+      "locationName": "丸子橋第一広場"
+    }
+  },
+  "categoryCode": "03",
+  "category": {
+    "code": "03",
+    "name": "特別大会",
+    "color": "#ffc93d"
+  },
+  "tourInfo": {
+    "rules": "",
+    "notes": "防寒対策について】\n河川敷は断続的に風が吹くため、夕方にかけて肌寒く感じる場合がございます。各自で防寒対策をお願い致します。\n\n【服装について】\n大会会場は砂地となっておりますので汚れても良い服装でお越しください。\n\n【ゴミの持ち帰り】\nゴミは各自でお持ち帰りください。\nよろしくお願い致します。"
+  },
+  "courtLayout": {
+    "grid": "14,13,12,11,10,9,8\n7,6,5,4,3,2,1",
+    "labelTop": "ゲートボール場、ゴルフ場",
+    "labelBottom": "丸子橋",
+    "labelLeft": "多摩川",
+    "labelRight": "新丸子駅方面",
+    "centerLabel": {
+      "text": "本部",
+      "pos": "bottom"
+    }
+  },
+  "folderName": "",
+  "publishedAt": "2026-12-14T08:06:55.425Z"
+}
