@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:30:00.345Z",
+  "updatedAt": "2026-12-14T07:30:53.801Z",
   "eventCode": "9990",
   "rounds": [
     {
@@ -109,48 +109,77 @@
         {
           "team1": "0001",
           "team2": "0017",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "0009",
           "team2": "0025",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "0005",
           "team2": "0021",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "0013",
           "team2": "0029",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "0003",
           "team2": "0019",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "0011",
           "team2": "0027",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "0007",
           "team2": "0023",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "0015",
           "team2": "0002",
+          "win1": true,
+          "win2": false
+        }
+      ]
+    },
+    {
+      "name": "3回戦",
+      "matches": [
+        {
+          "team1": "",
+          "team2": "0009",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "0005",
+          "team2": "0013",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "0003",
+          "team2": "0011",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "0007",
+          "team2": "0015",
           "win1": false,
           "win2": false
         }
