@@ -185,8 +185,189 @@
       "prio": ""
     }
   ],
-  "teams": [],
-  "teamsUpdatedAt": "",
+  "teams": [
+    {
+      "id": "001",
+      "name": "0001",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "002",
+      "name": "0002",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "003",
+      "name": "0003",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "004",
+      "name": "0004",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "005",
+      "name": "0005",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "006",
+      "name": "0006",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "007",
+      "name": "0007",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "008",
+      "name": "0008",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "009",
+      "name": "0009",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "010",
+      "name": "0010",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "011",
+      "name": "0011",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "012",
+      "name": "0012",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "013",
+      "name": "0013",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "014",
+      "name": "0014",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "015",
+      "name": "0015",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "016",
+      "name": "0016",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "017",
+      "name": "0017",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "018",
+      "name": "0018",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "019",
+      "name": "0019",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "020",
+      "name": "0020",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "021",
+      "name": "0021",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "022",
+      "name": "0022",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "023",
+      "name": "0023",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "024",
+      "name": "0024",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "025",
+      "name": "0025",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "026",
+      "name": "0026",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "027",
+      "name": "0027",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "028",
+      "name": "0028",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "029",
+      "name": "0029",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    },
+    {
+      "id": "030",
+      "name": "0030",
+      "members": "enc1:XF9cWkdLHVhY",
+      "company": ""
+    }
+  ],
+  "teamsUpdatedAt": "2026-12-14T07:22:57.156Z",
   "eventPeriodStart": "2026-12-14T16:12",
   "eventPeriodEnd": "2026-12-31T16:12",
   "receptionPw": "1234",
