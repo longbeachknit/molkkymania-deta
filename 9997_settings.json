@@ -6,155 +6,170 @@
   "gasUrl": "https://script.google.com/macros/s/AKfycbwUvrS-HoO2FlYQi5TCjCSPMZmvdmI-0gxEyuGlZS2xRaMeiqsMvWEK1IOiDevqPN3P/exec",
   "sheetUrl": "https://docs.google.com/spreadsheets/d/10kX_5fP6sHJMaTPOdWhjWqW1n2Qzj344ZIdXNMDelWo/edit?usp=sharing",
   "priority": "tournament",
+  "matchType": "team",
+  "hasPrelim": true,
+  "receptionMembers": false,
+  "receptionType": "normal",
+  "receptionPwOff": false,
+  "practiceMode": false,
+  "privateOnly": false,
+  "privatePwHash": "",
+  "nameMode": "real",
   "matchRules": [
     {
+      "fmt": "best2",
       "code": "06",
       "name": "第1試合",
-      "fmt": "best2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best2",
       "code": "07",
       "name": "第2試合",
-      "fmt": "best2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best2",
       "code": "08",
       "name": "第3試合",
-      "fmt": "best2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "round2",
       "code": "01",
       "name": "予選①",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "round2",
       "code": "02",
       "name": "予選②",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "round2",
       "code": "03",
       "name": "予選③",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "round2",
       "code": "04",
       "name": "予選④",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "round2",
       "code": "05",
       "name": "予選⑤",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     }
   ],
   "tourneyRules": [
     {
+      "fmt": "round2",
       "code": "00",
       "name": "",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best3",
       "code": "01",
       "name": "決勝トーナメント",
-      "fmt": "best3",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best2",
       "code": "02",
       "name": "5位タイトーナメント",
-      "fmt": "best2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best2",
       "code": "03",
       "name": "交流戦",
-      "fmt": "best2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best2",
       "code": "04",
       "name": "不戦勝交流戦",
-      "fmt": "best2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     }
   ],
   "roundRules": [
     {
-      "matchCode": "06",
-      "tourneyCode": "01",
+      "prio": "",
       "round": "1回戦",
-      "prio": ""
+      "matchCode": "06",
+      "tourneyCode": "01"
     },
     {
-      "matchCode": "07",
-      "tourneyCode": "01",
+      "prio": "",
       "round": "準決勝",
-      "prio": ""
-    },
-    {
-      "matchCode": "08",
-      "tourneyCode": "01",
-      "round": "決勝、3決",
-      "prio": ""
-    },
-    {
-      "matchCode": "06",
-      "tourneyCode": "02",
-      "round": "1回戦",
-      "prio": ""
-    },
-    {
       "matchCode": "07",
-      "tourneyCode": "02",
-      "round": "2回戦",
-      "prio": ""
+      "tourneyCode": "01"
     },
     {
+      "prio": "",
+      "round": "決勝、3決",
       "matchCode": "08",
-      "tourneyCode": "02",
+      "tourneyCode": "01"
+    },
+    {
+      "prio": "",
+      "round": "1回戦",
+      "matchCode": "06",
+      "tourneyCode": "02"
+    },
+    {
+      "prio": "",
+      "round": "2回戦",
+      "matchCode": "07",
+      "tourneyCode": "02"
+    },
+    {
+      "prio": "",
       "round": "5位タイ決定戦",
-      "prio": ""
+      "matchCode": "08",
+      "tourneyCode": "02"
     },
     {
       "matchCode": "07",
       "tourneyCode": "03",
-      "round": "1回戦",
+      "round": "①",
+      "prio": ""
+    },
+    {
+      "matchCode": "07",
+      "tourneyCode": "04",
+      "round": "①",
       "prio": ""
     }
   ],
@@ -240,10 +255,20 @@
       "members": "enc1:XF9dXUdLHVlf"
     }
   ],
+  "teamsUpdatedAt": "2026-12-15T02:16:15.610Z",
   "eventPeriodStart": "2026-08-19T19:54",
   "eventPeriodEnd": "2026-08-22T19:54",
   "receptionPw": "1234",
   "bracketTeamCount": 8,
+  "bracket1Name": "決勝トーナメント",
+  "bracket2TeamCount": 0,
+  "bracket2Name": "Bトーナメント",
+  "exhibition": {
+    "enabled": false,
+    "count": 0,
+    "games": []
+  },
+  "advanceRules": [],
   "systemChart": {
     "enabled": true,
     "cornerLabel": "",
@@ -295,40 +320,58 @@
         "startRow": 1,
         "note": "",
         "cells": [
-          "1回戦"
+          "①"
+        ]
+      },
+      {
+        "name": "不戦勝交流戦",
+        "startRow": 1,
+        "note": "",
+        "cells": [
+          "①"
         ]
       }
     ],
     "colors": {
       "決勝トーナメント": "pink",
       "5位タイトーナメント": "green",
-      "交流戦": "green"
+      "交流戦": "green",
+      "不戦勝交流戦": "green"
     },
     "loseArrows": {
       "決勝トーナメント@1": false
     },
+    "loseTo": {},
+    "links": [],
     "cellColors": {}
   },
   "venue": {
     "code": "99",
-    "name": "その他"
+    "name": "その他",
+    "themeColor": "",
+    "detail": {}
+  },
+  "categoryCode": "01",
+  "category": {
+    "code": "01",
+    "name": "通常大会",
+    "color": ""
   },
   "tourInfo": {
-    "rules": "",
-    "notes": ""
+    "notes": "",
+    "rules": ""
   },
   "courtLayout": {
     "grid": "5,6,7,8\n1,2,3,4",
     "labelTop": "交通遊園",
-    "labelBottom": "バラ園",
     "labelLeft": "入り口側",
     "labelRight": "浜寺運河",
     "centerLabel": {
       "text": "本部・屋根",
       "pos": "bottom"
-    }
+    },
+    "labelBottom": "バラ園"
   },
   "folderName": "テンプレ",
-  "publishedAt": "2026-08-20T04:12:41.941Z",
-  "teamsUpdatedAt": "2026-12-15T02:16:15.610Z"
+  "publishedAt": "2026-12-15T02:17:34.385Z"
 }
