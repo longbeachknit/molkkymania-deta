@@ -185,8 +185,141 @@
       "tourneyCode": "05"
     }
   ],
-  "teams": [],
-  "teamsUpdatedAt": "",
+  "teams": [
+    {
+      "id": "001",
+      "name": "長瀞シューターズ",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "002",
+      "name": "自主自律",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "003",
+      "name": "ジャーマニーズ",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "004",
+      "name": "本日が初めてのプレー",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "005",
+      "name": "チームSA",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "006",
+      "name": "グッドモルッキングガイ",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "007",
+      "name": "次郎",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "008",
+      "name": "通信基盤サービス部Wチーム",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "009",
+      "name": "NIGHT WORKERS",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "010",
+      "name": "通信基盤サービス部Nチーム",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "011",
+      "name": "モルック事業部　営業二課",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "012",
+      "name": "生まれただけで親孝行",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "013",
+      "name": "モルック人間3号",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "014",
+      "name": "プロモルック選手のおともだちたち",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "015",
+      "name": "モルッカーリの遵守",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "016",
+      "name": "ぷちとまと",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "017",
+      "name": "高部探偵事務所",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "018",
+      "name": "PUIPUIモルッカー",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "019",
+      "name": "あゆみ",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "020",
+      "name": "ホールセール",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "021",
+      "name": "投げれば当たる",
+      "members": "",
+      "company": ""
+    },
+    {
+      "id": "022",
+      "name": "とらわれた宇宙人",
+      "members": "",
+      "company": ""
+    }
+  ],
+  "teamsUpdatedAt": "2026-12-17T05:42:26.203Z",
   "eventPeriodStart": "2026-12-19T09:00",
   "eventPeriodEnd": "2026-12-19T18:00",
   "receptionPw": "1965",
