@@ -17,160 +17,160 @@
   "nameMode": "real",
   "matchRules": [
     {
+      "fmt": "round2",
       "code": "01",
       "name": "予選①",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "round2",
       "code": "02",
       "name": "予選②",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "round2",
       "code": "03",
       "name": "予選③",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "round2",
       "code": "04",
       "name": "予選④",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "round2",
       "code": "05",
       "name": "予選⑤",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best2",
       "code": "06",
       "name": "第1試合",
-      "fmt": "best2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best2",
       "code": "07",
       "name": "第2試合",
-      "fmt": "best2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best3",
       "code": "08",
       "name": "第3試合",
-      "fmt": "best3",
-      "turnLimit": 12,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 12
     }
   ],
   "tourneyRules": [
     {
+      "fmt": "round2",
       "code": "00",
       "name": "",
-      "fmt": "round2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best2",
       "code": "01",
       "name": "決勝トーナメント",
-      "fmt": "best2",
-      "turnLimit": 12,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 12
     },
     {
+      "fmt": "best2",
       "code": "02",
       "name": "5位タイトーナメント",
-      "fmt": "best2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best2",
       "code": "03",
       "name": "交流戦",
-      "fmt": "best2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     },
     {
+      "fmt": "best2",
       "code": "04",
       "name": "不戦勝交流戦",
-      "fmt": "best2",
-      "turnLimit": true,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": true
     }
   ],
   "roundRules": [
     {
-      "matchCode": "06",
-      "tourneyCode": "01",
+      "prio": "",
       "round": "1回戦",
-      "prio": ""
+      "matchCode": "06",
+      "tourneyCode": "01"
     },
     {
-      "matchCode": "07",
-      "tourneyCode": "01",
+      "prio": "",
       "round": "準決勝",
-      "prio": ""
+      "matchCode": "07",
+      "tourneyCode": "01"
     },
     {
-      "matchCode": "08",
-      "tourneyCode": "01",
+      "prio": "match",
       "round": "決勝、3決",
-      "prio": "match"
-    },
-    {
-      "matchCode": "06",
-      "tourneyCode": "02",
-      "round": "1回戦",
-      "prio": ""
-    },
-    {
-      "matchCode": "07",
-      "tourneyCode": "02",
-      "round": "2回戦",
-      "prio": ""
-    },
-    {
       "matchCode": "08",
-      "tourneyCode": "02",
+      "tourneyCode": "01"
+    },
+    {
+      "prio": "",
+      "round": "1回戦",
+      "matchCode": "06",
+      "tourneyCode": "02"
+    },
+    {
+      "prio": "",
+      "round": "2回戦",
+      "matchCode": "07",
+      "tourneyCode": "02"
+    },
+    {
+      "prio": "",
       "round": "5位タイ決定戦",
-      "prio": ""
+      "matchCode": "08",
+      "tourneyCode": "02"
     },
     {
-      "matchCode": "07",
-      "tourneyCode": "03",
+      "prio": "",
       "round": "①",
-      "prio": ""
+      "matchCode": "07",
+      "tourneyCode": "03"
     },
     {
-      "matchCode": "07",
-      "tourneyCode": "04",
+      "prio": "",
       "round": "①",
-      "prio": ""
+      "matchCode": "07",
+      "tourneyCode": "04"
     }
   ],
   "teams": [
@@ -363,8 +363,8 @@
   "venue": {
     "code": "99",
     "name": "その他",
-    "themeColor": "",
-    "detail": {}
+    "detail": {},
+    "themeColor": ""
   },
   "categoryCode": "01",
   "category": {
@@ -373,20 +373,20 @@
     "color": ""
   },
   "tourInfo": {
-    "rules": "",
-    "notes": ""
+    "notes": "",
+    "rules": ""
   },
   "courtLayout": {
     "grid": "1,2,3,4,5,6,7,8",
     "labelTop": "",
-    "labelBottom": "",
     "labelLeft": "",
     "labelRight": "",
     "centerLabel": {
       "text": "",
       "pos": "bottom"
-    }
+    },
+    "labelBottom": ""
   },
-  "folderName": "",
-  "publishedAt": "2026-12-15T02:37:10.184Z"
+  "folderName": "テンプレ",
+  "publishedAt": "2026-12-17T06:44:36.369Z"
 }
