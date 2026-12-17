@@ -1,0 +1,82 @@
+{
+  "updatedAt": "2026-12-17T05:45:34.111Z",
+  "matches": [
+    {
+      "matchId": "01_0020_01_001",
+      "tourneyCode": "01",
+      "teamA": "016",
+      "teamB": "017",
+      "combinedId": "01_0020_01_001_01_016017"
+    },
+    {
+      "matchId": "01_0020_01_002",
+      "tourneyCode": "01",
+      "teamA": "012",
+      "teamB": "021",
+      "combinedId": "01_0020_01_002_01_012021"
+    },
+    {
+      "matchId": "01_0020_01_003",
+      "tourneyCode": "01",
+      "teamA": "013",
+      "teamB": "020",
+      "combinedId": "01_0020_01_003_01_013020"
+    },
+    {
+      "matchId": "01_0020_01_004",
+      "tourneyCode": "01",
+      "teamA": "014",
+      "teamB": "019",
+      "combinedId": "01_0020_01_004_01_014019"
+    },
+    {
+      "matchId": "01_0020_01_005",
+      "tourneyCode": "01",
+      "teamA": "011",
+      "teamB": "022",
+      "combinedId": "01_0020_01_005_01_011022"
+    },
+    {
+      "matchId": "01_0020_01_006",
+      "tourneyCode": "01",
+      "teamA": "015",
+      "teamB": "018",
+      "combinedId": "01_0020_01_006_01_015018"
+    },
+    {
+      "matchId": "01_0020_01_007",
+      "tourneyCode": "05",
+      "teamA": "004",
+      "teamB": "008",
+      "combinedId": "01_0020_01_007_05_004008"
+    },
+    {
+      "matchId": "01_0020_01_008",
+      "tourneyCode": "05",
+      "teamA": "001",
+      "teamB": "010",
+      "combinedId": "01_0020_01_008_05_001010"
+    },
+    {
+      "matchId": "01_0020_01_009",
+      "tourneyCode": "05",
+      "teamA": "003",
+      "teamB": "006",
+      "combinedId": "01_0020_01_009_05_003006"
+    },
+    {
+      "matchId": "01_0020_01_010",
+      "tourneyCode": "05",
+      "teamA": "002",
+      "teamB": "009",
+      "combinedId": "01_0020_01_010_05_002009"
+    },
+    {
+      "matchId": "01_0020_01_011",
+      "tourneyCode": "05",
+      "teamA": "005",
+      "teamB": "007",
+      "combinedId": "01_0020_01_011_05_005007"
+    }
+  ]
+}
