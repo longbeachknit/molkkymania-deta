@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-14T06:36:20.768Z",
+  "updatedAt": "2026-12-18T02:05:45.015Z",
   "eventCode": "0014",
   "rounds": [
     {
@@ -357,7 +357,7 @@
       "name": "4回戦",
       "matches": [
         {
-          "team1": "",
+          "team1": "あぽーくす",
           "team2": "たくーま",
           "win1": false,
           "win2": true
