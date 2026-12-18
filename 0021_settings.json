@@ -173,8 +173,59 @@
       "prio": ""
     }
   ],
-  "teams": [],
-  "teamsUpdatedAt": "",
+  "teams": [
+    {
+      "id": "001",
+      "name": "縁の輪ーズ",
+      "members": "enc1:i97MjffVy+P6iMfrX5CDnNaumYTs7Y7X3AGM0cCP192TmIXWpKI="
+    },
+    {
+      "id": "002",
+      "name": "ブルーベリー",
+      "members": "enc1:heL+jffRxcv8iMTkX5Oxr9emhYXM+YzV9wGOwcaM+uyQl4XVn6VBivzijeWBjNPxjMz/"
+    },
+    {
+      "id": "003",
+      "name": "Flapping YM",
+      "members": "enc1:ivvcj9PUyvzYiOHdlti9Hti/p4Xf24zV98vp3IjE5A=="
+    },
+    {
+      "id": "004",
+      "name": "のーねーむ2nd",
+      "members": "enc1:iODPjuXmzun6jujykPSN0bG2GYnV+YL9287q647o/JD0ox7YpZGK+9yI6f/O6e+O6Nw="
+    },
+    {
+      "id": "005",
+      "name": "SQUARE",
+      "members": "enc1:iN7dj9PzyMzOhdXgX5OcrdWFqIrb+I7kwQGN2NyNzPmQkqXZtbtBit3ajeWBgMPNjc7/"
+    },
+    {
+      "id": "006",
+      "name": "わえん",
+      "members": "enc1:iP/lj9b2y+rJiv3rX5Kfu9Wcg4r+zIPq7w=="
+    },
+    {
+      "id": "007",
+      "name": "チームむくのき",
+      "members": "enc1:ivvcjuXmyu3OiNDHX5Cfk9emhYji74PY+cjF+UGB49eTsZ7XrqqK+92M1fc="
+    },
+    {
+      "id": "008",
+      "name": "のーねーむ",
+      "members": "enc1:hMT0jffRy8XAitf6X5K5gtSKmIrI7I3z9wGO9OSBxMSWrIzTs6CO7sSI6u4="
+    },
+    {
+      "id": "009",
+      "name": "シマモトモルッククラブ",
+      "members": "enc1:iMHajffVxOn9idDrX5CPpdWfpYr02I/Rww=="
+    },
+    {
+      "id": "010",
+      "name": "みかん",
+      "members": "enc1:hPrbjtnYxebgi/TRX5y4hdWAlIjg50eO16SM0/iP6OhZxKKo1o3mifTGjumT"
+    }
+  ],
+  "teamsUpdatedAt": "2026-12-18T09:04:07.112Z",
   "eventPeriodStart": "2026-12-20T08:30",
   "eventPeriodEnd": "2026-12-20T18:00",
   "receptionPw": "",
