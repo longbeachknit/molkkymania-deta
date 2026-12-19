@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:06:42.435Z",
+  "updatedAt": "2026-12-19T04:25:30.372Z",
   "eventCode": "0020",
   "rounds": [
     {
@@ -163,22 +163,39 @@
           "team1": "",
           "team2": "自主自律",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "プロモルック選手のおともだちたち",
           "team2": "モルック人間3号",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "NIGHT WORKERS",
           "team2": "モルッカーリの遵守",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "通信基盤サービス部Wチーム",
+          "team2": "長瀞シューターズ",
+          "win1": false,
+          "win2": true
+        }
+      ]
+    },
+    {
+      "name": "準決勝",
+      "matches": [
+        {
+          "team1": "自主自律",
+          "team2": "モルック人間3号",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "モルッカーリの遵守",
           "team2": "長瀞シューターズ",
           "win1": false,
           "win2": false
