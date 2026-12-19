@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:28:02.730Z",
+  "updatedAt": "2026-12-19T03:06:42.435Z",
   "eventCode": "0020",
   "rounds": [
     {
@@ -109,48 +109,77 @@
         {
           "team1": "PUIPUIモルッカー(1)",
           "team2": "あゆみ",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "自主自律",
           "team2": "モルック事業部　営業二課",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "本日が初めてのプレー",
           "team2": "プロモルック選手のおともだちたち",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "モルック人間3号",
           "team2": "チームSA",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "NIGHT WORKERS",
           "team2": "生まれただけで親孝行",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "ぷちとまと",
           "team2": "モルッカーリの遵守",
           "win1": false,
-          "win2": false
+          "win2": true
         },
         {
           "team1": "通信基盤サービス部Wチーム",
           "team2": "PUIPUIモルッカー",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "長瀞シューターズ",
           "team2": "投げれば当たる",
+          "win1": true,
+          "win2": false
+        }
+      ]
+    },
+    {
+      "name": "3回戦",
+      "matches": [
+        {
+          "team1": "",
+          "team2": "自主自律",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "プロモルック選手のおともだちたち",
+          "team2": "モルック人間3号",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "NIGHT WORKERS",
+          "team2": "モルッカーリの遵守",
+          "win1": false,
+          "win2": false
+        },
+        {
+          "team1": "通信基盤サービス部Wチーム",
+          "team2": "長瀞シューターズ",
           "win1": false,
           "win2": false
         }
