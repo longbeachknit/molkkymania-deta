@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:31:17.856Z",
+  "updatedAt": "2026-12-19T06:50:38.491Z",
   "eventCode": "0020",
   "rounds": [
     {
@@ -191,14 +191,25 @@
         {
           "team1": "自主自律",
           "team2": "モルック人間3号",
-          "win1": false,
+          "win1": true,
           "win2": false
         },
         {
           "team1": "モルッカーリの遵守",
           "team2": "長瀞シューターズ",
-          "win1": false,
+          "win1": true,
           "win2": false
+        }
+      ]
+    },
+    {
+      "name": "決勝",
+      "matches": [
+        {
+          "team1": "自主自律",
+          "team2": "モルッカーリの遵守",
+          "win1": false,
+          "win2": true
         }
       ]
     }
