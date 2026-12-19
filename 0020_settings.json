@@ -10,7 +10,7 @@
   "hasPrelim": false,
   "receptionMembers": true,
   "receptionType": "contract",
-  "receptionPwOff": false,
+  "receptionPwOff": true,
   "practiceMode": false,
   "privateOnly": true,
   "privatePwHash": "3086d01dacf998f33814156d6073dc3f8de6fadf2c2fa9913c9505911f6e5733",
@@ -455,5 +455,5 @@
     "labelBottom": "丸子橋"
   },
   "folderName": "",
-  "publishedAt": "2026-12-19T00:07:25.132Z"
+  "publishedAt": "2026-12-19T00:35:50.993Z"
 }
