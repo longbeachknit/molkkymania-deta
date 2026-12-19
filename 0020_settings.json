@@ -11,7 +11,7 @@
   "receptionMembers": true,
   "receptionType": "contract",
   "receptionPwOff": true,
-  "practiceMode": false,
+  "practiceMode": true,
   "privateOnly": true,
   "privatePwHash": "3086d01dacf998f33814156d6073dc3f8de6fadf2c2fa9913c9505911f6e5733",
   "nameMode": "nickname",
@@ -190,7 +190,7 @@
       "id": "001",
       "name": "ホールセール",
       "company": "",
-      "members": ""
+      "members": "enc1:juz7iOjVzurNjurQkPaRcxzRtvqM78eI+4mL6smK9883AdGzpdbuw4/pz5quzIru1Tdflq6l07GZju3IiOjdzuvVKQ=="
     },
     {
       "id": "002",
@@ -208,7 +208,7 @@
       "id": "004",
       "name": "チームSA",
       "company": "",
-      "members": ""
+      "members": "enc1:ju7niOrUzun6QYr12ZasudOzqI7uwkeI+6mL6PSK9duWrI0c0bTrjO3jiPiyi+j8"
     },
     {
       "id": "005",
@@ -232,25 +232,25 @@
       "id": "008",
       "name": "モルック事業部　営業二課",
       "company": "",
-      "members": ""
+      "members": "enc1:iOfsjM7byvXPi/X8X5CfitaumYXE/o7P3gGNx+SO4MOSuYPXjLuIwvxHjtekj/3divXklq+107Ozju74"
     },
     {
       "id": "009",
       "name": "自主自律",
       "company": "",
-      "members": ""
+      "members": "enc1:hPL+jtrIxeDDiM3TX5CiltemhYrz847b8gGPysKA99uStIzUjohBiuPPjO2dgfLpjNDU"
     },
     {
       "id": "010",
       "name": "PUIPUIモルッカー",
       "company": "",
-      "members": ""
+      "members": "enc1:i9fNgujRytf9QYzE/JOWr9SKjorb7EeNw72N1+GP/+CTmIUc1I3Mhu7hjc2Vjv/6"
     },
     {
       "id": "011",
       "name": "高部探偵事務所",
       "company": "",
-      "members": ""
+      "members": "enc1:juzOiOjbzurCQYr2zJavmdOwgkGM7tSI+4aL6vRFl/HYzrG5"
     },
     {
       "id": "012",
@@ -274,19 +274,19 @@
       "id": "015",
       "name": "長瀞シューターズ",
       "company": "",
-      "members": ""
+      "members": "enc1:i/DjjffRAY3Y3Ibc4lnLkonUqcFDi/LWnrLbRYvP/pb7sg=="
     },
     {
       "id": "016",
       "name": "グッドモルッキングガイ",
       "company": "",
-      "members": ""
+      "members": "enc1:iMvLjvn1yvzZQYDhxJCcgxzXm+SJwc1HnZD4gfrN"
     },
     {
       "id": "017",
       "name": "あゆみ",
       "company": "",
-      "members": ""
+      "members": "enc1:ju3qR4j4r4vr6Yr14FnOs7LRtPeM7f4="
     },
     {
       "id": "018",
@@ -304,13 +304,13 @@
       "id": "020",
       "name": "ジャーマニーズ",
       "company": "",
-      "members": ""
+      "members": "enc1:ju7uiOrHzunHQYr13JasmNOzlUGM7fiI+KuL6MM="
     },
     {
       "id": "021",
       "name": "プロモルック選手のおともだちたち",
       "company": "",
-      "members": ""
+      "members": "enc1:idfBjfboAYzT+I7gw1nItYrXus5DhePfn7HA"
     },
     {
       "id": "022",
@@ -319,7 +319,7 @@
       "members": ""
     }
   ],
-  "teamsUpdatedAt": "2026-12-17T05:42:48.479Z",
+  "teamsUpdatedAt": "2026-12-19T00:58:19.260Z",
   "eventPeriodStart": "2026-12-19T09:00",
   "eventPeriodEnd": "2026-12-19T18:00",
   "receptionPw": "1965",
@@ -455,5 +455,5 @@
     "labelBottom": "丸子橋"
   },
   "folderName": "",
-  "publishedAt": "2026-12-19T00:35:50.993Z"
+  "publishedAt": "2026-12-19T00:58:53.910Z"
 }
