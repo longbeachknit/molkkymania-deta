@@ -17,86 +17,86 @@
   "nameMode": "nickname",
   "matchRules": [
     {
+      "fmt": "best2",
       "code": "01",
       "name": "第1試合",
-      "fmt": "best2",
-      "turnLimit": 10,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 10
     },
     {
+      "fmt": "best2",
       "code": "02",
       "name": "第2試合",
-      "fmt": "best2",
-      "turnLimit": 10,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 10
     },
     {
+      "fmt": "best2",
       "code": "03",
       "name": "第3試合",
-      "fmt": "best2",
-      "turnLimit": 10,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 10
     },
     {
+      "fmt": "best2",
       "code": "04",
       "name": "第4試合",
-      "fmt": "best2",
-      "turnLimit": 10,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 10
     },
     {
+      "fmt": "best2",
       "code": "05",
       "name": "第5試合",
-      "fmt": "best2",
-      "turnLimit": 10,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 10
     }
   ],
   "tourneyRules": [
     {
+      "fmt": "best2",
       "code": "01",
       "name": "決勝トーナメント",
-      "fmt": "best2",
-      "turnLimit": 10,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 10
     },
     {
+      "fmt": "best2",
       "code": "02",
       "name": "5位タイトーナメント",
-      "fmt": "best2",
-      "turnLimit": 10,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 10
     },
     {
+      "fmt": "best2",
       "code": "03",
       "name": "17位タイトーナメント",
-      "fmt": "best2",
-      "turnLimit": 10,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 10
     },
     {
+      "fmt": "best2",
       "code": "04",
       "name": "交流戦",
-      "fmt": "best2",
-      "turnLimit": 10,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 10
     },
     {
+      "fmt": "best2",
       "code": "05",
       "name": "不戦勝交流戦",
-      "fmt": "best2",
-      "turnLimit": 10,
+      "playerMax": 4,
       "playerMin": 2,
-      "playerMax": 4
+      "turnLimit": 10
     }
   ],
   "roundRules": [
@@ -189,134 +189,134 @@
     {
       "id": "001",
       "name": "ホールセール",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "002",
       "name": "投げれば当たる",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "003",
       "name": "NIGHT WORKERS",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "004",
       "name": "チームSA",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "005",
       "name": "本日が初めてのプレー",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "006",
       "name": "モルッカーリの遵守",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "007",
       "name": "通信基盤サービス部Wチーム",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "008",
       "name": "モルック事業部　営業二課",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "009",
       "name": "自主自律",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "010",
       "name": "PUIPUIモルッカー",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "011",
       "name": "高部探偵事務所",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "012",
       "name": "次郎",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "013",
       "name": "モルック人間3号",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "014",
       "name": "生まれただけで親孝行",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "015",
       "name": "長瀞シューターズ",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "016",
       "name": "グッドモルッキングガイ",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "017",
       "name": "あゆみ",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "018",
       "name": "通信基盤サービス部Nチーム",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "019",
       "name": "とらわれた宇宙人",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "020",
       "name": "ジャーマニーズ",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "021",
       "name": "プロモルック選手のおともだちたち",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     },
     {
       "id": "022",
       "name": "ぷちとまと",
-      "members": "",
-      "company": ""
+      "company": "",
+      "members": ""
     }
   ],
   "teamsUpdatedAt": "2026-12-17T05:42:48.479Z",
@@ -417,7 +417,6 @@
   "venue": {
     "code": "01",
     "name": "川崎",
-    "themeColor": "#1E88E5",
     "detail": {
       "notes": [],
       "rules": "",
@@ -431,7 +430,8 @@
       "sections": [],
       "mapImageUrl": "https://app.molkky.co.jp/maps/488d24ed02c27fbe.jpg",
       "locationName": "丸子橋第一広場"
-    }
+    },
+    "themeColor": "#1E88E5"
   },
   "categoryCode": "03",
   "category": {
@@ -440,20 +440,20 @@
     "color": "#ffc93d"
   },
   "tourInfo": {
-    "rules": "",
-    "notes": "防寒対策について】\n河川敷は断続的に風が吹くため、夕方にかけて肌寒く感じる場合がございます。各自で防寒対策をお願い致します。\n\n【服装について】\n大会会場は砂地となっておりますので汚れても良い服装でお越しください。\n\n【ゴミの持ち帰り】\nゴミは各自でお持ち帰りください。\nよろしくお願い致します。"
+    "notes": "防寒対策について】\n河川敷は断続的に風が吹くため、夕方にかけて肌寒く感じる場合がございます。各自で防寒対策をお願い致します。\n\n【服装について】\n大会会場は砂地となっておりますので汚れても良い服装でお越しください。\n\n【ゴミの持ち帰り】\nゴミは各自でお持ち帰りください。\nよろしくお願い致します。",
+    "rules": ""
   },
   "courtLayout": {
-    "grid": "14,13,12,11,10,9,8\n7,6,5,4,3,2,1",
+    "grid": "7,8,9,10,11,12\n6,5,4,3,2,1",
     "labelTop": "ゲートボール場、ゴルフ場",
-    "labelBottom": "丸子橋",
     "labelLeft": "多摩川",
-    "labelRight": "新丸子駅方面",
+    "labelRight": "新丸子駅",
     "centerLabel": {
       "text": "本部",
       "pos": "bottom"
-    }
+    },
+    "labelBottom": "丸子橋"
   },
   "folderName": "",
-  "publishedAt": "2026-12-14T08:06:55.425Z"
+  "publishedAt": "2026-12-19T00:07:25.132Z"
 }
